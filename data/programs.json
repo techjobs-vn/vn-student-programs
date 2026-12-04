@@ -12002,5 +12002,30 @@
     "added_at": "2026-10-29",
     "updated_at": "2026-10-29",
     "notes": "Chưa thấy trang CDFresh trên domain Unilever; ngày lấy từ tin của UEH và NEU. Đăng ký qua bit.ly/CDFresh2027."
+  },
+  {
+    "slug": "misa-m-gen-business-internship",
+    "name": "MISA M-GEN Business Internship",
+    "type": "internship",
+    "company": {
+      "name": "MISA",
+      "slug": null,
+      "domain": "misa.vn"
+    },
+    "official_url": "https://www.misa.vn/tuyen-dung/6039",
+    "description": "Chương trình thực tập sinh kinh doanh khách hàng doanh nghiệp (B2B) của MISA cho sinh viên năm cuối và tân cử nhân, làm việc toàn thời gian tại Hà Nội hoặc TP. Hồ Chí Minh.",
+    "tracks": [
+      "Kinh doanh khách hàng doanh nghiệp"
+    ],
+    "fields": [
+      "business"
+    ],
+    "eligibility": "Sinh viên năm cuối hoặc mới tốt nghiệp quan tâm kinh doanh B2B.",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-04",
+    "updated_at": "2026-12-04"
   }
 ]

@@ -1433,3 +1433,50 @@
 {"url":"https://vieclam.tmu.edu.vn/danh-sach-mau-cv","first_seen":"2026-12-02","verdict":"rejected","reason":"trang mẫu CV"}
 {"url":"https://vieclam.tmu.edu.vn/upload-cv-ung-vien","first_seen":"2026-12-02","verdict":"rejected","reason":"trang hồ sơ người dùng"}
 {"url":"https://vieclam.tmu.edu.vn/huong-dan-ntd-nsi1495","first_seen":"2026-12-02","verdict":"rejected","reason":"trang hướng dẫn nhà tuyển dụng"}
+{"url":"https://vieclam.tmu.edu.vn/m-gen-business-internship-2026-build-the-next-generation-of-business-talents-news129881651772","first_seen":"2026-12-04","verdict":"added","program_slug":"misa-m-gen-business-internship"}
+{"url":"https://www.misa.vn/tuyen-dung/6039","first_seen":"2026-12-04","verdict":"added","program_slug":"misa-m-gen-business-internship"}
+{"url":"https://vieclam.tmu.edu.vn/ruc-ro-chuong-trinh-hdbank-future-banker-2026-2027-thuc-tap-san-sang-vung-v-news700899929623","first_seen":"2026-12-04","verdict":"duplicate","program_slug":"hdbank-future-banker"}
+{"url":"https://youth.neu.edu.vn/vi/thong-tin-tuyen-dung-2657/crystal-associate-programme-2027","first_seen":"2026-12-04","verdict":"duplicate","program_slug":"crystal-associate-programme"}
+{"url":"https://vieclam.tmu.edu.vn/vietnam-airlines-recruitment-2026-khoi-dau-hanh-trinh-su-nghiep-cung-hang-ha-news210917485660","first_seen":"2026-12-04","verdict":"rejected","reason":"tuyển chuyên viên theo vị trí, không phải chương trình dành cho sinh viên/mới tốt nghiệp"}
+{"url":"https://vieclam.tmu.edu.vn/ngay-hoi-viec-lam-vietnam-airlines-2026-co-hoi-tuyen-dung-truc-tiep-lon-nhat-na-news500075859935","first_seen":"2026-12-04","verdict":"rejected","reason":"sự kiện ngày hội việc làm"}
+{"url":"https://youth.neu.edu.vn/vi/thong-tin-tuyen-dung-2657/aspire-future-leaders-2027","first_seen":"2026-12-04","verdict":"rejected","reason":"Aspire Future Leaders 2.0 yêu cầu 1–3 năm kinh nghiệm, ngoài đối tượng sinh viên/mới tốt nghiệp; trang chính thức không ghi ngày"}
+{"url":"https://jobs.neu.edu.vn/jobs/aspire-future-leaders-2027-coca-cola-beverages-vietnam-1202612021427","first_seen":"2026-12-04","verdict":"rejected","reason":"Aspire Future Leaders 2.0 yêu cầu 1–3 năm kinh nghiệm, ngoài đối tượng sinh viên/mới tốt nghiệp"}
+{"url":"https://jobs.neu.edu.vn/companies/8tfo7ll9tv1fjdl","first_seen":"2026-12-04","verdict":"rejected","reason":"trang công ty chung"}
+{"url":"https://www.coca-cola.com/vn/vi","first_seen":"2026-12-04","verdict":"rejected","reason":"trang chủ công ty chung"}
+{"url":"https://forum.uit.edu.vn/u/SynergieGlobal","first_seen":"2026-12-04","verdict":"rejected","reason":"trang hồ sơ người dùng"}
+{"url":"https://forum.uit.edu.vn/t/associate-forward-deployed-engineer/165305","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://vieclam.tmu.edu.vn/telesales-khoa-hoc-sales-giao-duc-full-time-jxi6870372","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://vieclam.tmu.edu.vn/nhan-vien-ban-hang-jxi6869971","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://vieclam.tmu.edu.vn/nhan-vien-quan-tri-kenh-youtube-phat-trien-leader-jxi6870686","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://vieclam.tmu.edu.vn/thuc-tap-sinh-tu-van-tai-chinh-kinh-doanh-telesales-cong-ty-ho-tro-data-khach-hang-chua-kinh-nghiem-duoc-dao-tao-jxi6870677","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ (telesales)"}
+{"url":"https://vieclam.tmu.edu.vn/to-chuc-khoa-tap-huan-tang-cuong-kien-thuc-phap-luat-lao-dong-ve-di-lam-them-va-news681513544602","first_seen":"2026-12-04","verdict":"rejected","reason":"sự kiện tập huấn, không phải chương trình"}
+{"url":"https://vieclam.tmu.edu.vn/danh-muc-cac-chuong-trinh-thuc-tap-noi-bat-news169844063873","first_seen":"2026-12-04","verdict":"rejected","reason":"trang danh mục tổng hợp, không phải một chương trình"}
+{"url":"https://vieclam.tmu.edu.vn/tpbank-tuyen-dung-khong-yeu-cau-kinh-nghiem-thong-bao-tuyen-dung-di-lam-lu-news148447886441","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển dụng chung nhiều vị trí, không phải chương trình có tên"}
+{"url":"https://vieclam.tmu.edu.vn/chao-mung-ngay-van-hoa-viet-nam-24-11-2026-news270845371609","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tức của trường"}
+{"url":"https://vieclam.tmu.edu.vn/khoa-tieng-anh-truong-dai-hoc-thuong-mai-don-nhan-su-dong-hanh-tu-nha-tai-tro-news267395475430","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tức của trường"}
+{"url":"https://vieclam.tmu.edu.vn/le-ky-niem-44-nam-ngay-nha-giao-viet-nam-20-11-1982-20-11-2026-news487007401542","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tức của trường"}
+{"url":"https://vieclam.tmu.edu.vn/le-ky-ket-bien-ban-ghi-nho-hop-tac-giua-truong-dai-hoc-thuong-mai-va-cuc-quan-ly-news883680725968","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tức của trường"}
+{"url":"https://vieclam.tmu.edu.vn/tmu-bo-cong-thuong-phoi-hop-cung-truong-dai-hoc-thuong-mai-to-chuc-chuong-trin-news662425733753","first_seen":"2026-12-04","verdict":"rejected","reason":"sự kiện của trường"}
+{"url":"https://vieclam.tmu.edu.vn/sang-11-11-dien-ra-su-kien-kol-koc-ket-noi-cung-sinh-vien-tieu-dung-thong-min-news603960771759","first_seen":"2026-12-04","verdict":"rejected","reason":"sự kiện"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-kiem-toan-MTQyNg.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-nhan-su-MTQyNA.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-social-media-marketing-MTQyNQ.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-kiem-toan-MTQyMw.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-ke-toan---tu-van-thue-MTQyMg.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-kinh-doanh-bat-dong-san-MTQyMQ.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-MTQyMA.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ, không nêu chương trình"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-tuyen-dung-MTQxOQ.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh---khcn-ub-MTQxNw.html","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.uet.vnu.edu.vn/developer-intern-jxi6869695","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.uet.vnu.edu.vn/fresher-transmission-engineer-bitel-viettel-peru-jxi6868070","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ (Bitel Peru)"}
+{"url":"https://vieclam.uet.vnu.edu.vn/ky-thuat-vien-xe-nang-dien-jxi6860104","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://vieclam.uet.vnu.edu.vn/game-tester-jxi6866821","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://httt.uit.edu.vn/tham-quan-doanh-nghiep-va-trao-chung-nhan-khoa-hoc-scrum-tai-axon-active-viet-nam-nam-2026/","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tức của trường"}
+{"url":"https://httt.uit.edu.vn/sinh-vien-nganh-thuong-mai-dien-tu-uit-van-dung-kien-thuc-chuyen-nganh-tai-cuoc-thi-e-commerce-export-challenge-hub-2026/","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tức/cuộc thi của trường"}
+{"url":"https://www.fit.hcmus.edu.vn/tin-tuc/d/trung-tam-tin-hoc-truong-dai-hoc-khtn-tphcm-tuyen-dung-17702","first_seen":"2026-12-04","verdict":"rejected","reason":"trường tuyển nhân sự cho chính mình"}
+{"url":"https://youth.neu.edu.vn/vi/thong-tin-tuyen-dung-2657/nhan-vien-phu-trach-ho-so-kinh-doanh-3800","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/nhung-nha-sang-tao-noi-dung-dung-suc-anh-huong-de-lan-toa-ve-dep-viet-nam","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tức của trường"}
+{"url":"https://vieclam.tmu.edu.vn/nhan-vien-kinh-doanh-phat-trien-cua-hang-fresh-shop-cua-hang-thuc-pham-thit-sach-jxi6868126","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://vieclam.tmu.edu.vn/thuc-tap-sinh-kinh-doanh-jxi6867897","first_seen":"2026-12-04","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.tmu.edu.vn/nhan-vien-dich-vu-khach-hang-jxi6867377","first_seen":"2026-12-04","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://vku.udn.vn/vi/notice/thong-bao-ve-viec-trien-khai-thuc-hien-tin-dung-doi-voi-sinh-vien/","first_seen":"2026-12-04","verdict":"rejected","reason":"thông báo tín dụng sinh viên của trường"}
