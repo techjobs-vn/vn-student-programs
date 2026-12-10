@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 09/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 378 chương trình · 60 đang mở_
+_Kiểm tra: 10/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 378 chương trình · 61 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -43,6 +43,7 @@ _Kiểm tra: 09/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 3
 | The Chinese University of Hong Kong \(CUHK\) | [HKSAR Government Scholarship \(CUHK nomination, non-local\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/#hksar-government-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
 | Korea Advanced Institute of Science and Technology \(KAIST\) | [KAIST Scholarship \(International Undergraduate\)](https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 22/09/2026 | 14/01/2027 |
 | National Taiwan University \(NTU\) | [NTU International Undergraduate Student Scholarship](https://admissions.ntu.edu.tw/fees-scholarships/scholarships/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 29/09/2026 | 19/01/2027 |
+| Crystal International Group \(Việt Nam\) | [Crystal Associate Programme \(Chương trình Nhà lãnh đạo Tương lai Tập đoàn Crystal\)](https://crystalcareers.vn/) | Quản trị viên tập sự | Vận hành, Kỹ thuật, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 10/12/2026 | 20/01/2027 |
 | Đại học Công nghệ Nanyang \(NTU\), Singapore | [Nanyang Global Scholarship \(NTU Singapore\)](https://www.ntu.edu.sg/admissions/ug/scholarships/scholarship-opportunities/detail/nanyang-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 15/10/2026 | 20/01/2027 |
 | Đại học Công nghệ Nanyang \(NTU\), Singapore | [NTU ASEAN Undergraduate Scholarship](https://www.ntu.edu.sg/admissions/ug/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 15/10/2026 | 20/01/2027 |
 | Ulsan National Institute of Science and Technology \(UNIST\) | [UNIST Scholarship \(International Undergraduate\)](https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do) | Học bổng | Công nghệ, Kỹ thuật, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 02/12/2026 | 22/01/2027 |
@@ -79,7 +80,6 @@ _Kiểm tra: 09/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 3
 | [TinyFish](https://techjobs.vn/companies/tinyfish?utm_source=github&utm_medium=vn-student-programs) | [TinyFish Ambassador Program](https://www.tinyfish.ai/ambassadors) | Đại sứ sinh viên | Công nghệ | 🟢 Đang mở | 2026 | — | — |
 | [TinyFish](https://techjobs.vn/companies/tinyfish?utm_source=github&utm_medium=vn-student-programs) | [TinyFish Student Program](https://www.tinyfish.ai/students) | Đại sứ sinh viên | Công nghệ | 🟢 Đang mở | 2026 | — | — |
 | [WorldQuant](https://techjobs.vn/companies/worldquant?utm_source=github&utm_medium=vn-student-programs) | [WorldQuant BRAIN Research Consultant Program](https://worldquantbrain.com/consultant) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | — | — |
-| Crystal International Group \(Việt Nam\) | [Crystal Associate Programme \(Chương trình Nhà lãnh đạo Tương lai Tập đoàn Crystal\)](https://crystalcareers.vn/) | Quản trị viên tập sự | Vận hành, Kỹ thuật, Kinh doanh – Marketing | 🟡 Sắp mở | 2026 | 10/12/2026 | 20/01/2027 |
 | National University of Singapore \(NUS\) | [ASEAN Undergraduate Scholarship](https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/asean-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2026 | 16/12/2026 | 17/02/2027 |
 | National University of Singapore \(NUS\) | [NUS International Undergraduate Scholarship](https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/nus-international-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2026 | 16/12/2026 | 17/02/2027 |
 | National Yang Ming Chiao Tung University \(NYCU\) | [NYCU International Student Scholarship \(new students\)](https://oia.nycu.edu.tw/oia/en/app/data/view?id=792&module=nycu0012&serno=0f046f83-4147-4ec7-8921-bbaccd8c678f) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2026 | 20/12/2026 | 15/03/2027 |
