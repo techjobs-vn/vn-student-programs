@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 11/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 378 chương trình · 60 đang mở_
+_Kiểm tra: 12/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 378 chương trình · 58 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -30,8 +30,6 @@ _Kiểm tra: 11/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 3
 | Gates Cambridge Trust \(Đại học Cambridge\) | [Gates Cambridge Scholarship](https://www.gatescambridge.org/apply/eligibility/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 11/09/2026 | — |
 | [TPBank](https://techjobs.vn/companies/tpbank?utm_source=github&utm_medium=vn-student-programs) | [TPBank Tập sự tiềm năng \(Công nghệ\)](https://tuyendung.tpb.vn/vi/jobs/RkV54P) | Fresher | Công nghệ | 🟢 Đang mở | 2026 | 15/09/2026 | — |
 | Swire Coca-Cola Việt Nam | [Chương trình Thực tập Coca-Cola STEMX](https://careersvn.app.swirecocacola.com/job/Ch%C6%B0%C6%A1ng-Tr%C3%ACnh-Th%E1%BB%B1c-T%E1%BA%ADp-Coca-Cola-STEMX-2026-Nh%C3%A0-M%C3%A1y-Mi%E1%BB%81n-B%E1%BA%AFc-%28H%C3%A0-N%E1%BB%99i%29/1283-vi_VN/) | Thực tập | Kỹ thuật, Vận hành | 🟢 Đang mở | 2026 | 17/09/2026 | — |
-| Sophia University | [Sophia University Benefactors' \(Adachi\) Scholarship](https://piloti.sophia.ac.jp/eng/scholarships1/scholraship_e0005/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 11/11/2026 | 11/12/2026 |
-| Sophia University | [Sophia University New Student Scholarship](https://www.sophia.ac.jp/eng/admissions-and-aid/tuition/scholarship-before/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 11/11/2026 | 11/12/2026 |
 | [Ngân hàng TMCP Á Châu \(ACB\)](https://techjobs.vn/companies/acb?utm_source=github&utm_medium=vn-student-programs) | [The Next Banker](https://www.acbjobs.com.vn/pages/the-next-banker) | Thực tập | Tài chính | 🟢 Đang mở | 2026 | 01/10/2026 | 12/12/2026 |
 | Simon Fraser University | [International Undergraduate Scholars Entrance Scholarship \(USES\)](https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 01/10/2026 | 15/12/2026 |
 | [TMA Tech Group](https://techjobs.vn/companies/tma-solutions?utm_source=github&utm_medium=vn-student-programs) | [TMA Industry Internship](https://www.tma.vn/tuyen-dung/thuc-tap) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | — | 25/12/2026 |
@@ -177,10 +175,12 @@ _Kiểm tra: 11/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 3
 | Zhejiang University \(International Business School, Haining\) | [ZIBS Hai Scholarship](https://zibs.zju.edu.cn/enzibs/UndergraduateApplication/list.htm) | Học bổng | Kinh doanh – Marketing | ⚪ Chưa rõ | 2026 | — | — |
 
 <details>
-<summary>Đã đóng đợt gần nhất (222) — thường mở lại hằng năm</summary>
+<summary>Đã đóng đợt gần nhất (224) — thường mở lại hằng năm</summary>
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
+| Sophia University | [Sophia University Benefactors' \(Adachi\) Scholarship](https://piloti.sophia.ac.jp/eng/scholarships1/scholraship_e0005/) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 11/11/2026 | 11/12/2026 |
+| Sophia University | [Sophia University New Student Scholarship](https://www.sophia.ac.jp/eng/admissions-and-aid/tuition/scholarship-before/) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 11/11/2026 | 11/12/2026 |
 | University of Warwick | [Warwick Postgraduate Research Scholarships \(Chancellor's\)](https://warwick.ac.uk/services/dc/schols_fund/applicants/competitions/) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 05/10/2026 | 10/12/2026 |
 | Đại học Kyoto | [Kyoto iUP \(Kyoto University International Undergraduate Program\) – miễn học phí và học bổng](https://www.iup.kyoto-u.ac.jp/apply/) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 02/11/2026 | 03/12/2026 |
 | Hong Kong University of Science and Technology \(HKUST\) | [HKUST Future Leaders Award](https://join.hkust.edu.hk/future-leaders-award) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 02/10/2026 | 02/12/2026 |
