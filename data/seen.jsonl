@@ -1691,3 +1691,14 @@
 {"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-chung-tu-xuat-nhap-khau-MTQ1Mg.html","first_seen":"2026-12-11","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
 {"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-tu-van-chung-khoan-MTQ1MQ.html","first_seen":"2026-12-11","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
 {"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-hanh-chinh---ke-toan-MTQ1MA.html","first_seen":"2026-12-11","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url": "https://youth.neu.edu.vn/vi/tin-tuc-2590/hoi-thao-khoa-hoc-quoc-gia-vai-tro-cua-tri-thuc-tre-trong-nen-kinh-te-so-lan-thu-vii", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Hội thảo khoa học, không phải chương trình tuyển dụng"}
+{"url": "https://youth.neu.edu.vn/vi/tin-tuc-2590/khoi-dau-cua-su-hop-tac-giua-doan-thanh-nien-dai-hoc-quoc-gia-lao-va-doan-thanh-nien-dai-hoc-kinh-te-quoc-dan", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Tin hợp tác đoàn thanh niên, không phải chương trình"}
+{"url": "https://youth.neu.edu.vn/vi/tin-tuc-2590/gap-neu-cuoi-tuan-so-39-mua-3", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Sự kiện/tin tức của trường"}
+{"url": "https://soict.hust.edu.vn/thong-bao-thi-hoc-ky-2026-1.html", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Thông báo thi học kỳ, không liên quan"}
+{"url": "https://jobs.neu.edu.vn/companies/fmgp5umcy8143u1", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Trang công ty chung"}
+{"url": "https://jobs.neu.edu.vn/jobs/chuong-trinh-thuc-tap-huong-luong-tai-phap-2027-gece-viet-nam-1202612141629", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "GECE là đơn vị môi giới thực tập hưởng lương ở nước ngoài, không phải chương trình tuyển dụng tại Việt Nam"}
+{"url": "https://gecexchange.com/", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Trang chủ đơn vị môi giới thực tập nước ngoài, ngoài phạm vi"}
+{"url": "https://hvnh.edu.vn/ctsv/vn/cohoivieclam/mb-thai-nguyen-tuyen-dung-thuc-tap-sinh-tot-nghiep-nam-2026-danh-cho-sinh-vien-hoc-vien-ngan-hang-1012.html", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Tin thực tập của một chi nhánh MB, không phải chương trình có tên"}
+{"url": "https://vieclam.uet.vnu.edu.vn/truong-nhom-ky-su-du-lieu-jxi6887771", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Tin tuyển một vị trí lẻ"}
+{"url": "https://www.fit.uet.vnu.edu.vn/cac-nhom-nghien-cuu/", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Trang nhóm nghiên cứu của khoa"}
+{"url": "https://vieclam.uet.vnu.edu.vn/thuc-tap-sinh-kinh-doanh-b2b-han-nhat-luong-3-5-trieu-nghi-t7-cn-jxi6886077", "first_seen": "2026-12-15", "verdict": "rejected", "reason": "Tin thực tập một vị trí lẻ, bán thời gian"}
