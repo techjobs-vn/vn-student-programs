@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 16/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 378 chương trình · 58 đang mở_
+_Kiểm tra: 16/12/2026 · dữ liệu thay đổi lần cuối: 16/12/2026 · 378 chương trình · 59 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -42,6 +42,7 @@ _Kiểm tra: 16/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 3
 | Đại học Công nghệ Nanyang \(NTU\), Singapore | [Nanyang Global Scholarship \(NTU Singapore\)](https://www.ntu.edu.sg/admissions/ug/scholarships/scholarship-opportunities/detail/nanyang-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 15/10/2026 | 20/01/2027 |
 | Đại học Công nghệ Nanyang \(NTU\), Singapore | [NTU ASEAN Undergraduate Scholarship](https://www.ntu.edu.sg/admissions/ug/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 15/10/2026 | 20/01/2027 |
 | Ulsan National Institute of Science and Technology \(UNIST\) | [UNIST Scholarship \(International Undergraduate\)](https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do) | Học bổng | Công nghệ, Kỹ thuật, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 02/12/2026 | 22/01/2027 |
+| [F88](https://techjobs.vn/companies/f88?utm_source=github&utm_medium=vn-student-programs) | [F88 IT Freshers](https://nhansu.f88.vn/itfreshers2026) | Fresher | Công nghệ | 🟢 Đang mở | 2027 | — | 25/01/2027 |
 | University of Oxford | [Reach Oxford Scholarship](https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford) | Học bổng | Tổng hợp | 🟢 Đang mở | 2027 | — | 26/01/2027 |
 | Gwangju Institute of Science and Technology \(GIST\) | [GIST College Scholarship \(International Undergraduate\)](https://ipa.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf) | Học bổng | Công nghệ, Kỹ thuật | 🟢 Đang mở | 2026 | 01/12/2026 | 29/01/2027 |
 | UrBox | [UrBox Internship Program \(Future Talent Program\)](https://talent.urbox.vn/job/hn-urbox-internship-program-2026-2027-4208) | Thực tập | Công nghệ, Kinh doanh – Marketing, Vận hành | 🟢 Đang mở | 2026 | — | 31/01/2027 |
@@ -173,7 +174,7 @@ _Kiểm tra: 16/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 3
 | Zhejiang University \(International Business School, Haining\) | [ZIBS Hai Scholarship](https://zibs.zju.edu.cn/enzibs/UndergraduateApplication/list.htm) | Học bổng | Kinh doanh – Marketing | ⚪ Chưa rõ | 2026 | — | — |
 
 <details>
-<summary>Đã đóng đợt gần nhất (226) — thường mở lại hằng năm</summary>
+<summary>Đã đóng đợt gần nhất (225) — thường mở lại hằng năm</summary>
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -363,7 +364,6 @@ _Kiểm tra: 16/12/2026 · dữ liệu thay đổi lần cuối: 27/11/2026 · 3
 | [Sapo Technology](https://techjobs.vn/companies/sapo?utm_source=github&utm_medium=vn-student-programs) | [Sapo Internship: Future Tech Talent](https://tuyendung.sapo.vn/co-hoi-viec-lam/sapo-internship-future-tech-talent-2026-a3807.html) | Thực tập | Công nghệ | 🔴 Đã đóng | 2026 | — | 10/03/2026 |
 | XBrain \(TechX\) | [Xbrain x AWS Accelerator Internship Program](https://xbrain.com.vn/program) | Thực tập | Công nghệ | 🔴 Đã đóng | 2026 | — | 10/03/2026 |
 | Bộ Giáo dục Singapore \(MOE\) | [ASEAN Scholarship \(Bộ Giáo dục Singapore\) dành cho học sinh Việt Nam](https://www.moe.gov.sg/financial-matters/awards-scholarships/asean-scholarship/vietnam) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 05/01/2026 | 09/03/2026 |
-| [F88](https://techjobs.vn/companies/f88?utm_source=github&utm_medium=vn-student-programs) | [F88 IT Freshers](https://nhansu.f88.vn/itfreshers2026) | Fresher | Công nghệ | 🔴 Đã đóng | 2026 | — | 05/03/2026 |
 | Đại học Anh Quốc Việt Nam \(BUV\) | [The British Ambassador's Scholarship - BUV](https://buv.edu.vn/en/admission-and-fees/scholarships/the-british-ambassadors-scholarship) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | — | 04/03/2026 |
 | Đại học Anh Quốc Việt Nam \(BUV\) | [Vice Chancellor's Scholarship - BUV](https://buv.edu.vn/en/admission-and-fees/scholarships/vice-chancellors-scholarship) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | — | 04/03/2026 |
 | UpBase | [UpBase Management Trainee](https://upbase.asia/careers) | Quản trị viên tập sự | Kinh doanh – Marketing, Công nghệ, Vận hành | 🔴 Đã đóng | 2026 | — | 03/03/2026 |
