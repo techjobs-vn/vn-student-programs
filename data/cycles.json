@@ -873,6 +873,17 @@
     "updated_at": "2026-10-01"
   },
   {
+    "program_slug": "f88-it-freshers",
+    "year": 2027,
+    "opens_at": null,
+    "deadline": "2027-02-15",
+    "sources": [
+      "https://nhansu.f88.vn/itfreshers2027",
+      "https://vieclam.uet.vnu.edu.vn/it-freshers-2027-chuong-trinh-tuyen-dung-va-phat-trien-nhan-tai-cong-nghe-tre-cua-f88-jxi6886483"
+    ],
+    "updated_at": "2026-12-17"
+  },
+  {
     "program_slug": "luvina-academy",
     "year": 2026,
     "opens_at": null,
