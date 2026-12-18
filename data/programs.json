@@ -12002,5 +12002,59 @@
     "added_at": "2026-10-29",
     "updated_at": "2026-10-29",
     "notes": "Chưa thấy trang CDFresh trên domain Unilever; ngày lấy từ tin của UEH và NEU. Đăng ký qua bit.ly/CDFresh2027."
+  },
+  {
+    "slug": "techcombank-corporate-rm-accelerator",
+    "name": "Techcombank Corporate Relationship Management Associate",
+    "type": "graduate",
+    "company": {
+      "name": "Techcombank",
+      "slug": "techcombank"
+    },
+    "official_url": "https://tuyendung.techcombankjobs.com/corporate-rm-accelerator-program",
+    "description": "Chương trình 18 tháng, luân chuyển 3 vị trí, đào tạo chuyên viên quan hệ khách hàng doanh nghiệp tại khối CIBG của Techcombank.",
+    "fields": [
+      "finance"
+    ],
+    "eligibility": "Cử nhân Quản trị kinh doanh, Tài chính – Ngân hàng, Thống kê hoặc trường top; nguồn nêu 1–3 năm kinh nghiệm nhưng mở cho mới tốt nghiệp; IELTS 6.0 tương đương.",
+    "duration": "18 tháng",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-18",
+    "updated_at": "2026-12-18",
+    "notes": "Ngày lấy từ tin jobs.neu.edu.vn; trang chính thức không nêu ngày. Địa điểm Hà Nội, TP.HCM."
+  },
+  {
+    "slug": "elcom-e-gen-talent",
+    "name": "Elcom E-GEN Talent Program",
+    "type": "internship",
+    "company": {
+      "name": "Elcom Corporation",
+      "slug": null,
+      "domain": "elcom.com.vn"
+    },
+    "official_url": "https://www.elcom.com.vn/elcom-egen-season4",
+    "description": "Chương trình thực tập khoảng 6 tháng theo dự án (GEOTWIN, camera hành trình AI), có cơ hội trở thành nhân viên chính thức; mùa 4.",
+    "tracks": [
+      "Software",
+      "Artificial Intelligence",
+      "Solution Engineer",
+      "Product Development",
+      "Embedded AIoT"
+    ],
+    "fields": [
+      "tech"
+    ],
+    "eligibility": "Sinh viên năm cuối hoặc sắp tốt nghiệp ngành CNTT, toán tin, tự động hoá, điện tử viễn thông; GPA từ 3.2, tiếng Anh tốt.",
+    "duration": "Khoảng 6 tháng",
+    "recurring": "yearly",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-18",
+    "updated_at": "2026-12-18",
+    "notes": "Trang chính thức chỉ đọc được tiêu đề (render bằng JS); chi tiết lấy từ tin jobs.neu.edu.vn. Mùa trước từng bị loại vì chỉ có vị trí BD B2G, mùa 4 có vị trí kỹ thuật."
   }
 ]

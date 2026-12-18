@@ -1763,3 +1763,11 @@
 {"url": "https://jobs.neu.edu.vn/companies/qy044d0wwdhf00e", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "trang công ty chung"}
 {"url": "https://jobs.neu.edu.vn/http%20https:/www.techcombankjobs.com/", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "trang chủ tuyển dụng chung"}
 {"url": "https://soict.hust.edu.vn/soict-summer-school-2026-ket-noi-tri-thuc-thuc-day-nghien-cuu-ve-edge-ai.html", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "sự kiện, không phải chương trình"}
+{"url": "https://jobs.neu.edu.vn/jobs/vifon-management-trainee-program-2027-vifon-1202612161623", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "không có trang chương trình chính thức trên vifon.com.vn; các trang vifon.com.vn chỉ là tin tuyển từng vị trí"}
+{"url": "https://jobs.neu.edu.vn/jobs/techcombank-corporate-relationship-management-associate-techcombank-1202612171515", "first_seen": "2026-12-18", "verdict": "added", "program_slug": "techcombank-corporate-rm-accelerator"}
+{"url": "https://tuyendung.techcombankjobs.com/corporate-rm-accelerator-program", "first_seen": "2026-12-18", "verdict": "duplicate", "program_slug": "techcombank-corporate-rm-accelerator"}
+{"url": "https://youth.neu.edu.vn/vi/thong-tin-tuyen-dung-2657/e-gen-talent-program-season-4", "first_seen": "2026-12-18", "verdict": "added", "program_slug": "elcom-e-gen-talent"}
+{"url": "https://www.elcom.com.vn/elcom-egen-season4", "first_seen": "2026-12-18", "verdict": "duplicate", "program_slug": "elcom-e-gen-talent"}
+{"url": "https://jobs.neu.edu.vn/jobs/e-gen-talent-program-season-4-elcom-corporation-1202612161531", "first_seen": "2026-12-18", "verdict": "duplicate", "program_slug": "elcom-e-gen-talent"}
+{"url": "https://youth.neu.edu.vn/vi/thong-tin-tuyen-dung-2657/game-product-owner-fresher-2027", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "không xác minh được: trang rỗng, trang VNG sinh viên không liệt kê chương trình"}
+{"url": "https://www.fit.hcmus.edu.vn/tin-tuc/d/alphasphere-hiring-the-next-alpha-2027-full-stack-developer-trainee-program", "first_seen": "2026-12-18", "verdict": "duplicate"}
