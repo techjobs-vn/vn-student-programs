@@ -1763,3 +1763,51 @@
 {"url": "https://jobs.neu.edu.vn/companies/qy044d0wwdhf00e", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "trang công ty chung"}
 {"url": "https://jobs.neu.edu.vn/http%20https:/www.techcombankjobs.com/", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "trang chủ tuyển dụng chung"}
 {"url": "https://soict.hust.edu.vn/soict-summer-school-2026-ket-noi-tri-thuc-thuc-day-nghien-cuu-ve-edge-ai.html", "first_seen": "2026-12-18", "verdict": "rejected", "reason": "sự kiện, không phải chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/gioi-thieu-chung-2579/gioi-thieu-doan-tncs-ho-chi-minh-truong-dh-kinh-te-quoc-dan","first_seen":"2026-12-19","verdict":"rejected","reason":"trang giới thiệu Đoàn, không phải chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/co-cau-to-chuc-2584/ban-chap-hanh-doan-dai-hoc-kinh-te-quoc-dan-khoa-xxxvii-nhiem-ky-2025-2027","first_seen":"2026-12-19","verdict":"rejected","reason":"trang cơ cấu tổ chức Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/cac-thanh-tuu-dat-duoc-2580/cac-thanh-tuu-dat-duoc-5821","first_seen":"2026-12-19","verdict":"rejected","reason":"trang thành tích Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/youth","first_seen":"2026-12-19","verdict":"rejected","reason":"trang chủ/menu của trang Đoàn trường"}
+{"url":"https://youth.neu.edu.vn/vi/lien-chi-doan-2587","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu của Đoàn trường"}
+{"url":"https://youth.neu.edu.vn/vi/clb-to-doi","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu của Đoàn trường"}
+{"url":"https://bit.ly/2DYGP7Q?fbclid=IwAR1-3iHeFpdft57niF4VegbhBOZXdL0ZfdFKQA4v5VjSe274ApLZ7S8kiTs","first_seen":"2026-12-19","verdict":"rejected","reason":"link rút gọn cũ, không xác định được chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/hoat-dong-doan-truong","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu hoạt động Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/hoat-dong-lcd-chi-doan-truc-thuoc","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu hoạt động Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/hoat-dong-clb-to-doi-truc-thuoc","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu hoạt động Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/thong-bao-tc-kt","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu thông báo Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/khen-thuong-ky-luat","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu nội bộ Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/kien-toan-nhan-su","first_seen":"2026-12-19","verdict":"rejected","reason":"trang nhân sự nội bộ Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/quy-che-danh-gia-doan-vien-chi-doan-lcd","first_seen":"2026-12-19","verdict":"rejected","reason":"văn bản nội bộ Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/thong-bao-dang","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu thông báo Đảng"}
+{"url":"https://youth.neu.edu.vn/vi/hoat-dong-chi-bo-sinh-vien","first_seen":"2026-12-19","verdict":"rejected","reason":"trang menu hoạt động chi bộ"}
+{"url":"https://youth.neu.edu.vn/vi/van-ban-huong-dan","first_seen":"2026-12-19","verdict":"rejected","reason":"trang văn bản nội bộ"}
+{"url":"https://youth.neu.edu.vn/vi/thong-bao-tinh-nguyen","first_seen":"2026-12-19","verdict":"rejected","reason":"tình nguyện, ngoài phạm vi"}
+{"url":"https://youth.neu.edu.vn/vi/chuong-trinh-tinh-nguyen","first_seen":"2026-12-19","verdict":"rejected","reason":"tình nguyện, ngoài phạm vi"}
+{"url":"https://youth.neu.edu.vn/vi/van-ban-doan-cap-tren","first_seen":"2026-12-19","verdict":"rejected","reason":"văn bản nội bộ Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/van-ban-doan-truong","first_seen":"2026-12-19","verdict":"rejected","reason":"văn bản nội bộ Đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/cac-bieu-mau-2594","first_seen":"2026-12-19","verdict":"rejected","reason":"trang biểu mẫu"}
+{"url":"https://youth.neu.edu.vn/vi/danh-muc-sach-2686","first_seen":"2026-12-19","verdict":"rejected","reason":"danh mục sách"}
+{"url":"https://youth.neu.edu.vn/vi/gioi-thieu-sach-2687","first_seen":"2026-12-19","verdict":"rejected","reason":"giới thiệu sách"}
+{"url":"https://neubook.neu.edu.vn/?menu=244111","first_seen":"2026-12-19","verdict":"rejected","reason":"trang sách, không liên quan"}
+{"url":"https://youth.neu.edu.vn/vi/ke-hoach-huong-dan","first_seen":"2026-12-19","verdict":"rejected","reason":"trang văn bản nội bộ"}
+{"url":"https://youth.neu.edu.vn/vi/thong-tin-dai-hoi-doan-cac-cap","first_seen":"2026-12-19","verdict":"rejected","reason":"thông tin đại hội Đoàn"}
+{"url":"https://www.facebook.com/jobs4NEUers","first_seen":"2026-12-19","verdict":"rejected","reason":"trang mạng xã hội chung"}
+{"url":"https://www.facebook.com/groups/neu.careerexpo/","first_seen":"2026-12-19","verdict":"rejected","reason":"nhóm mạng xã hội chung"}
+{"url":"https://jobs.neu.edu.vn/","first_seen":"2026-12-19","verdict":"rejected","reason":"trang chủ bảng việc làm"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/thanh-nien-thu-do-tham-gia-hanh-trinh-do-nghien-cuu-hoc-tap-tai-thu-do-bac-kinh","first_seen":"2026-12-19","verdict":"rejected","reason":"tin tức hoạt động, không phải chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/sinh-vien-dua-ra-hang-nghin-y-tuong-cham-soc-suc-khoe-cong-dong","first_seen":"2026-12-19","verdict":"rejected","reason":"tin tức hoạt động, không phải chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/khong-khi-noel-da-ve-toi-neu","first_seen":"2026-12-19","verdict":"rejected","reason":"tin tức sự kiện"}
+{"url":"https://vieclam.tmu.edu.vn/thuc-tap-sinh-kinh-doanh-khach-san-4-sao-jxi6895266","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.uet.vnu.edu.vn/sysadmin-middle-trien-khai-server-jxi6896666","first_seen":"2026-12-19","verdict":"rejected","reason":"tin tuyển một vị trí lẻ, không phải fresher"}
+{"url":"https://vieclam.uet.vnu.edu.vn/network-juniper-fresher-jxi6896482","first_seen":"2026-12-19","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://forum.uit.edu.vn/t/hcm-hiring-business-analyst-intern/165427","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://forum.uit.edu.vn/tag/business-analyst/6281","first_seen":"2026-12-19","verdict":"rejected","reason":"trang tag diễn đàn"}
+{"url":"https://forum.uit.edu.vn/u/speranza","first_seen":"2026-12-19","verdict":"rejected","reason":"trang hồ sơ người dùng"}
+{"url":"https://jobs.neu.edu.vn/jobs/techcombank-corporate-relationship-management-associate-techcombank-1202612171515","first_seen":"2026-12-19","verdict":"rejected","reason":"có vẻ là tin một vị trí lẻ (Associate), chưa xác minh được"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/marketing-intern-MTQ3Ng.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/ecommerce-intern-MTQ3NQ.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/business-development-intern-MTQ3NA.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-marketing-MTQ3Mg.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-ngon-ngu-anh-MTQ3MQ.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-kiem-tra-cuoc-goi---nhap-lieu-ho-so-khach-hang-MTQ2OQ.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-tuyen-dung-MTQ3MA.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/[cadivi]---thuc-tap-sinh-nhan-su-MTQ2OA.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
