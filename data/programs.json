@@ -12002,5 +12002,36 @@
     "added_at": "2026-10-29",
     "updated_at": "2026-10-29",
     "notes": "Chưa thấy trang CDFresh trên domain Unilever; ngày lấy từ tin của UEH và NEU. Đăng ký qua bit.ly/CDFresh2027."
+  },
+  {
+    "slug": "elcom-e-gen-talent-program",
+    "name": "E-GEN Talent Program",
+    "type": "graduate",
+    "company": {
+      "name": "Elcom Corporation",
+      "slug": null,
+      "domain": "elcom.com.vn"
+    },
+    "official_url": "https://www.elcom.com.vn/elcom-egen-season4",
+    "description": "Chương trình trainee khoảng 6 tháng của Elcom cho 2 dự án (GEOTWIN, AI Dash Cam), có thể nhận làm chính thức sau chương trình.",
+    "tracks": [
+      "Software",
+      "AI",
+      "Solution Engineer",
+      "Product Development",
+      "Embedded (AIoT)"
+    ],
+    "fields": [
+      "tech"
+    ],
+    "eligibility": "Sinh viên năm cuối hoặc mới tốt nghiệp ngành CNTT, toán tin, tự động hoá, điện tử viễn thông; GPA từ 3.2.",
+    "duration": "khoảng 6 tháng",
+    "recurring": "yearly",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "notes": "Trang elcom.com.vn không đọc được nội dung khi fetch; thông tin lấy từ tin trên jobs.neu.edu.vn."
   }
 ]
