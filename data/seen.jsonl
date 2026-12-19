@@ -1811,3 +1811,10 @@
 {"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-kiem-tra-cuoc-goi---nhap-lieu-ho-so-khach-hang-MTQ2OQ.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
 {"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-tuyen-dung-MTQ3MA.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
 {"url":"https://vieclam.hub.edu.vn/portal/viec-lam/[cadivi]---thuc-tap-sinh-nhan-su-MTQ2OA.html","first_seen":"2026-12-19","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://jobs.neu.edu.vn/jobs/e-gen-talent-program-season-4-elcom-corporation-1202612161531","first_seen":"2026-12-19","verdict":"added","program_slug":"elcom-e-gen-talent-program"}
+{"url":"https://youth.neu.edu.vn/vi/thong-tin-tuyen-dung-2657/e-gen-talent-program-season-4","first_seen":"2026-12-19","verdict":"duplicate","program_slug":"elcom-e-gen-talent-program"}
+{"url":"https://www.elcom.com.vn/elcom-egen-season4","first_seen":"2026-12-19","verdict":"added","program_slug":"elcom-e-gen-talent-program"}
+{"url":"https://youth.neu.edu.vn/vi/thong-tin-tuyen-dung-2657/game-product-owner-fresher-2027","first_seen":"2026-12-19","verdict":"rejected","reason":"chưa xác minh được trang chính thức của VNG, chỉ có link tinyurl"}
+{"url":"https://jobs.neu.edu.vn/jobs/game-product-owner-fresher-2027-vng-group-1202612161432","first_seen":"2026-12-19","verdict":"rejected","reason":"chưa xác minh được trang chính thức của VNG, chỉ có link tinyurl"}
+{"url":"https://jobs.neu.edu.vn/jobs/vifon-management-trainee-program-2027-vifon-1202612161623","first_seen":"2026-12-19","verdict":"rejected","reason":"chưa có trang chương trình chính thức của Vifon, chỉ có các tin VIFON TRAINEE theo vị trí"}
+{"url":"https://www.fit.hcmus.edu.vn/tin-tuc/d/alphasphere-hiring-the-next-alpha-2027-full-stack-developer-trainee-program","first_seen":"2026-12-19","verdict":"duplicate","program_slug":"alphasphere-the-next-alpha"}
