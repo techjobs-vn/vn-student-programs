@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 19/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 378 chương trình · 59 đang mở_
+_Kiểm tra: 20/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 378 chương trình · 60 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -55,6 +55,7 @@ _Kiểm tra: 19/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 3
 | [RMIT Việt Nam](https://techjobs.vn/companies/rmit?utm_source=github&utm_medium=vn-student-programs) | [Computer Science Scholarship - RMIT Việt Nam](https://www.rmit.edu.vn/study-at-rmit/scholarships/future-undergraduate-student-scholarships/computer-science-scholarship) | Học bổng | Công nghệ | 🟢 Đang mở | 2026 | 01/10/2026 | 05/03/2027 |
 | Đại học RMIT Việt Nam | [Professor Nguyen Van Dao Scholarship - RMIT Việt Nam](https://www.rmit.edu.vn/study-at-rmit/scholarships/future-undergraduate-student-scholarships/professor-nguyen-van-dao-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 01/10/2026 | 05/03/2027 |
 | [RMIT Việt Nam](https://techjobs.vn/companies/rmit?utm_source=github&utm_medium=vn-student-programs) | [Vice-Chancellor's Scholars - RMIT Việt Nam](https://www.rmit.edu.vn/study-at-rmit/scholarships/future-undergraduate-student-scholarships/vice-chancellors-scholars) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 01/10/2026 | 05/03/2027 |
+| National Yang Ming Chiao Tung University \(NYCU\) | [NYCU International Student Scholarship \(new students\)](https://oia.nycu.edu.tw/oia/en/app/data/view?id=792&module=nycu0012&serno=0f046f83-4147-4ec7-8921-bbaccd8c678f) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 20/12/2026 | 15/03/2027 |
 | Quỹ Hợp tác và Phát triển Quốc tế Đài Loan \(TaiwanICDF\) | [TaiwanICDF International Higher Education Scholarship](https://www.icdf.org.tw/wSite/ct?xItem=12505&ctNode=31562&mp=2) | Học bổng | Kinh doanh – Marketing, Kỹ thuật, Công nghệ, Tổng hợp | 🟢 Đang mở | 2026 | 01/12/2026 | 15/03/2027 |
 | Ritsumeikan Asia Pacific University \(APU\) | [APU Tuition Reduction Scholarship for International Students](https://admissions.apu.ac.jp/costs_scholarships/before_enrollment/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 03/09/2026 | 17/03/2027 |
 | University of Bristol | [Think Big Scholarship \(University of Bristol\)](https://www.bristol.ac.uk/international/fees-finance/scholarships/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 27/10/2026 | 19/03/2027 |
@@ -78,7 +79,6 @@ _Kiểm tra: 19/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 3
 | [TinyFish](https://techjobs.vn/companies/tinyfish?utm_source=github&utm_medium=vn-student-programs) | [TinyFish Ambassador Program](https://www.tinyfish.ai/ambassadors) | Đại sứ sinh viên | Công nghệ | 🟢 Đang mở | 2026 | — | — |
 | [TinyFish](https://techjobs.vn/companies/tinyfish?utm_source=github&utm_medium=vn-student-programs) | [TinyFish Student Program](https://www.tinyfish.ai/students) | Đại sứ sinh viên | Công nghệ | 🟢 Đang mở | 2026 | — | — |
 | [WorldQuant](https://techjobs.vn/companies/worldquant?utm_source=github&utm_medium=vn-student-programs) | [WorldQuant BRAIN Research Consultant Program](https://worldquantbrain.com/consultant) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | — | — |
-| National Yang Ming Chiao Tung University \(NYCU\) | [NYCU International Student Scholarship \(new students\)](https://oia.nycu.edu.tw/oia/en/app/data/view?id=792&module=nycu0012&serno=0f046f83-4147-4ec7-8921-bbaccd8c678f) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2026 | 20/12/2026 | 15/03/2027 |
 | Aalto University | [Aalto University Excellence Scholarship \(Bachelor's\)](https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2027 | 07/01/2027 | 22/01/2027 |
 | Swedish Institute \(Viện Thụy Điển\) | [Swedish Institute Scholarship for Global Professionals](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2027 | 08/02/2027 | 24/02/2027 |
 | Daegu Gyeongbuk Institute of Science and Technology \(DGIST\) | [DGIST Scholarship \(International Undergraduate\)](https://www.dgist.ac.kr/iuadm/sub04_01.do) | Học bổng | Công nghệ, Kỹ thuật | 🟡 Sắp mở | 2026 | — | — |
