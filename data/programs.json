@@ -12002,5 +12002,29 @@
     "added_at": "2026-10-29",
     "updated_at": "2026-10-29",
     "notes": "Chưa thấy trang CDFresh trên domain Unilever; ngày lấy từ tin của UEH và NEU. Đăng ký qua bit.ly/CDFresh2027."
+  },
+  {
+    "slug": "nus-iris",
+    "name": "Internship and Research Immersion in Singapore (IRIS) @NUS",
+    "type": "internship",
+    "company": {
+      "name": "National University of Singapore",
+      "slug": null,
+      "domain": "nus.edu.sg"
+    },
+    "official_url": "https://nusgs.nus.edu.sg/page/irisnus/",
+    "description": "Thực tập nghiên cứu 2–3 tháng tại Đại học Quốc gia Singapore cho sinh viên đại học và học viên thạc sĩ từ ASEAN và các nước khác, có trợ cấp, hỗ trợ đi lại và chỗ ở.",
+    "fields": [
+      "general"
+    ],
+    "duration": "2–3 tháng",
+    "eligibility": "Sinh viên đại học (đã học ít nhất 2 năm) hoặc học viên thạc sĩ toàn thời gian, GPA từ 3.5/4.0; không nhận sinh viên đang học tại NUS.",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "notes": "Thực tập nghiên cứu ở nước ngoài, không phải nhà tuyển dụng tại Việt Nam: cần duyệt phạm vi. Trang NUS không đọc được nội dung; thông tin và hạn nộp lấy từ bài của CEPM FTU ngày 22/12/2026."
   }
 ]

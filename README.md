@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 24/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 378 chương trình · 60 đang mở_
+_Kiểm tra: 24/12/2026 · dữ liệu thay đổi lần cuối: 24/12/2026 · 379 chương trình · 61 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -36,6 +36,7 @@ _Kiểm tra: 24/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 3
 | Suntory PepsiCo Việt Nam | [Suntory PepsiCo Management Trainee Program](https://careers.suntorypepsico.vn/intro?id=171&meta_title=MT2026) | Quản trị viên tập sự | Kinh doanh – Marketing, Vận hành, Tài chính, Nhân sự | 🟢 Đang mở | 2026 | 23/11/2026 | 31/12/2026 |
 | The Chinese University of Hong Kong \(CUHK\) | [CUHK Admission Scholarships \(non-local undergraduates\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
 | The Chinese University of Hong Kong \(CUHK\) | [HKSAR Government Scholarship \(CUHK nomination, non-local\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/#hksar-government-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
+| National University of Singapore | [Internship and Research Immersion in Singapore \(IRIS\) @NUS](https://nusgs.nus.edu.sg/page/irisnus/) | Thực tập | Tổng hợp | 🟢 Đang mở | 2026 | — | 08/01/2027 |
 | Korea Advanced Institute of Science and Technology \(KAIST\) | [KAIST Scholarship \(International Undergraduate\)](https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 22/09/2026 | 14/01/2027 |
 | National Taiwan University \(NTU\) | [NTU International Undergraduate Student Scholarship](https://admissions.ntu.edu.tw/fees-scholarships/scholarships/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 29/09/2026 | 19/01/2027 |
 | Crystal International Group \(Việt Nam\) | [Crystal Associate Programme \(Chương trình Nhà lãnh đạo Tương lai Tập đoàn Crystal\)](https://crystalcareers.vn/) | Quản trị viên tập sự | Vận hành, Kỹ thuật, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 10/12/2026 | 20/01/2027 |

@@ -4148,5 +4148,15 @@
       "https://jobs.neu.edu.vn/jobs/suntory-pepsico-management-trainee-2027-suntory-pepsico-viet-nam-1202611251431"
     ],
     "updated_at": "2026-11-27"
+  },
+  {
+    "program_slug": "nus-iris",
+    "year": 2026,
+    "opens_at": null,
+    "deadline": "2027-01-08",
+    "sources": [
+      "https://cepm.ftu.edu.vn/irisnus-2027-thuc-tap-nghien-cuu-duoc-tai-tro-toan-phan-tai-dai-hoc-quoc-gia-singapore/"
+    ],
+    "updated_at": "2026-12-24"
   }
 ]
