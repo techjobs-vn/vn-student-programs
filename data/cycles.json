@@ -4148,5 +4148,61 @@
       "https://jobs.neu.edu.vn/jobs/suntory-pepsico-management-trainee-2027-suntory-pepsico-viet-nam-1202611251431"
     ],
     "updated_at": "2026-11-27"
+  },
+  {
+    "program_slug": "nestle-sparkthenext-leaders",
+    "year": 2026,
+    "opens_at": "2026-11-12",
+    "deadline": "2026-12-19",
+    "sources": [
+      "https://www.nestle.com.vn/vi/jobs/students-graduates/nestle-spark-the-next-leaders-program",
+      "https://jobs.neu.edu.vn/jobs/nestle-sparkthenext-leaders-program-management-trainee-2027-nestle-viet-nam-1202611240916"
+    ],
+    "updated_at": "2026-12-25",
+    "notes": "Tin đăng 24/11/2026; hạn nộp 23h59 ngày 19/12/2026; đi làm từ 05/2027."
+  },
+  {
+    "program_slug": "techcombank-corporate-rm-accelerator",
+    "year": 2026,
+    "opens_at": "2026-12-16",
+    "deadline": "2027-01-08",
+    "sources": [
+      "https://jobs.neu.edu.vn/jobs/techcombank-corporate-relationship-management-associate-techcombank-1202612171515",
+      "https://tuyendung.techcombankjobs.com/corporate-rm-accelerator-program"
+    ],
+    "updated_at": "2026-12-18"
+  },
+  {
+    "program_slug": "elcom-e-gen-talent",
+    "year": 2026,
+    "opens_at": "2026-12-01",
+    "deadline": "2026-12-31",
+    "sources": [
+      "https://www.elcom.com.vn/elcom-egen-season4",
+      "https://jobs.neu.edu.vn/jobs/e-gen-talent-program-season-4-elcom-corporation-1202612161531"
+    ],
+    "updated_at": "2026-12-25"
+  },
+  {
+    "program_slug": "nus-iris",
+    "year": 2026,
+    "opens_at": null,
+    "deadline": "2027-01-08",
+    "sources": [
+      "https://nusgs.nus.edu.sg/page/irisnus/",
+      "https://cepm.ftu.edu.vn/irisnus-2027-thuc-tap-nghien-cuu-duoc-tai-tro-toan-phan-tai-dai-hoc-quoc-gia-singapore/"
+    ],
+    "updated_at": "2026-12-25"
+  },
+  {
+    "program_slug": "vng-game-product-owner-fresher",
+    "year": 2026,
+    "opens_at": "2026-12-14",
+    "deadline": "2027-01-05",
+    "sources": [
+      "https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027",
+      "https://jobs.neu.edu.vn/jobs/game-product-owner-fresher-2027-vng-group-1202612161432"
+    ],
+    "updated_at": "2026-12-25"
   }
 ]
