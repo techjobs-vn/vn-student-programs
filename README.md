@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 25/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 378 chương trình · 60 đang mở_
+_Kiểm tra: 25/12/2026 · dữ liệu thay đổi lần cuối: 25/12/2026 · 383 chương trình · 64 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -31,11 +31,15 @@ _Kiểm tra: 25/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 3
 | [TPBank](https://techjobs.vn/companies/tpbank?utm_source=github&utm_medium=vn-student-programs) | [TPBank Tập sự tiềm năng \(Công nghệ\)](https://tuyendung.tpb.vn/vi/jobs/RkV54P) | Fresher | Công nghệ | 🟢 Đang mở | 2026 | 15/09/2026 | — |
 | Swire Coca-Cola Việt Nam | [Chương trình Thực tập Coca-Cola STEMX](https://careersvn.app.swirecocacola.com/job/Ch%C6%B0%C6%A1ng-Tr%C3%ACnh-Th%E1%BB%B1c-T%E1%BA%ADp-Coca-Cola-STEMX-2026-Nh%C3%A0-M%C3%A1y-Mi%E1%BB%81n-B%E1%BA%AFc-%28H%C3%A0-N%E1%BB%99i%29/1283-vi_VN/) | Thực tập | Kỹ thuật, Vận hành | 🟢 Đang mở | 2026 | 17/09/2026 | — |
 | [TMA Tech Group](https://techjobs.vn/companies/tma-solutions?utm_source=github&utm_medium=vn-student-programs) | [TMA Industry Internship](https://www.tma.vn/tuyen-dung/thuc-tap) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | — | 25/12/2026 |
+| Elcom Corporation | [Elcom E-GEN Talent Program](https://www.elcom.com.vn/elcom-egen-season4) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | 01/12/2026 | 31/12/2026 |
 | HDBank | [HDBank Future Banker 2026](https://hdbank.com.vn/) | Thực tập | Tài chính, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | — | 31/12/2026 |
 | [Sacombank](https://techjobs.vn/companies/sacombank?utm_source=github&utm_medium=vn-student-programs) | [Sacombank HeadStart](https://sacombankcareer.com) | Thực tập | Tài chính, Công nghệ | 🟢 Đang mở | 2026 | — | 31/12/2026 |
 | Suntory PepsiCo Việt Nam | [Suntory PepsiCo Management Trainee Program](https://careers.suntorypepsico.vn/intro?id=171&meta_title=MT2026) | Quản trị viên tập sự | Kinh doanh – Marketing, Vận hành, Tài chính, Nhân sự | 🟢 Đang mở | 2026 | 23/11/2026 | 31/12/2026 |
+| [VNG](https://techjobs.vn/companies/vng?utm_source=github&utm_medium=vn-student-programs) | [VNG Game Product Owner Fresher \(GPOF\)](https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027) | Fresher | Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 14/12/2026 | 05/01/2027 |
 | The Chinese University of Hong Kong \(CUHK\) | [CUHK Admission Scholarships \(non-local undergraduates\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
 | The Chinese University of Hong Kong \(CUHK\) | [HKSAR Government Scholarship \(CUHK nomination, non-local\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/#hksar-government-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
+| National University of Singapore | [Internship and Research Immersion in Singapore \(IRIS\) @NUS](https://nusgs.nus.edu.sg/page/irisnus/) | Thực tập | Tổng hợp | 🟢 Đang mở | 2026 | — | 08/01/2027 |
+| [Techcombank](https://techjobs.vn/companies/techcombank?utm_source=github&utm_medium=vn-student-programs) | [Techcombank Corporate Relationship Management Associate](https://tuyendung.techcombankjobs.com/corporate-rm-accelerator-program) | Graduate | Tài chính | 🟢 Đang mở | 2026 | 16/12/2026 | 08/01/2027 |
 | Korea Advanced Institute of Science and Technology \(KAIST\) | [KAIST Scholarship \(International Undergraduate\)](https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 22/09/2026 | 14/01/2027 |
 | National Taiwan University \(NTU\) | [NTU International Undergraduate Student Scholarship](https://admissions.ntu.edu.tw/fees-scholarships/scholarships/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 29/09/2026 | 19/01/2027 |
 | Crystal International Group \(Việt Nam\) | [Crystal Associate Programme \(Chương trình Nhà lãnh đạo Tương lai Tập đoàn Crystal\)](https://crystalcareers.vn/) | Quản trị viên tập sự | Vận hành, Kỹ thuật, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 10/12/2026 | 20/01/2027 |
@@ -46,7 +50,7 @@ _Kiểm tra: 25/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 3
 | Gwangju Institute of Science and Technology \(GIST\) | [GIST College Scholarship \(International Undergraduate\)](https://ipa.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf) | Học bổng | Công nghệ, Kỹ thuật | 🟢 Đang mở | 2026 | 01/12/2026 | 29/01/2027 |
 | UrBox | [UrBox Internship Program \(Future Talent Program\)](https://talent.urbox.vn/job/hn-urbox-internship-program-2026-2027-4208) | Thực tập | Công nghệ, Kinh doanh – Marketing, Vận hành | 🟢 Đang mở | 2026 | — | 31/01/2027 |
 | Maastricht University | [UM NL Global Studies Scholarship](https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/um-nl-global-studies) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 01/10/2026 | 01/02/2027 |
-| [F88](https://techjobs.vn/companies/f88?utm_source=github&utm_medium=vn-student-programs) | [F88 IT Freshers](https://nhansu.f88.vn/itfreshers2026) | Fresher | Công nghệ | 🟢 Đang mở | 2027 | — | 15/02/2027 |
+| [F88](https://techjobs.vn/companies/f88?utm_source=github&utm_medium=vn-student-programs) | [F88 IT Freshers](https://nhansu.f88.vn/itfreshers2027) | Fresher | Công nghệ | 🟢 Đang mở | 2027 | — | 15/02/2027 |
 | National University of Singapore \(NUS\) | [ASEAN Undergraduate Scholarship](https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/asean-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 16/12/2026 | 17/02/2027 |
 | National University of Singapore \(NUS\) | [NUS International Undergraduate Scholarship](https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/nus-international-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 16/12/2026 | 17/02/2027 |
 | McMaster University | [McMaster University Award of Excellence](https://future.mcmaster.ca/internationalawards/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 01/11/2026 | 19/02/2027 |
@@ -174,10 +178,11 @@ _Kiểm tra: 25/12/2026 · dữ liệu thay đổi lần cuối: 17/12/2026 · 3
 | Zhejiang University \(International Business School, Haining\) | [ZIBS Hai Scholarship](https://zibs.zju.edu.cn/enzibs/UndergraduateApplication/list.htm) | Học bổng | Kinh doanh – Marketing | ⚪ Chưa rõ | 2026 | — | — |
 
 <details>
-<summary>Đã đóng đợt gần nhất (225) — thường mở lại hằng năm</summary>
+<summary>Đã đóng đợt gần nhất (226) — thường mở lại hằng năm</summary>
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
+| Nestlé Việt Nam | [Nestlé #SparkTheNext Leaders Program](https://www.nestle.com.vn/vi/jobs/students-graduates/nestle-spark-the-next-leaders-program) | Quản trị viên tập sự | Công nghệ, Kỹ thuật, Tài chính, Kinh doanh – Marketing, Vận hành, Nhân sự | 🔴 Đã đóng | 2026 | 12/11/2026 | 19/12/2026 |
 | Simon Fraser University | [International Undergraduate Scholars Entrance Scholarship \(USES\)](https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 01/10/2026 | 15/12/2026 |
 | [Ngân hàng TMCP Á Châu \(ACB\)](https://techjobs.vn/companies/acb?utm_source=github&utm_medium=vn-student-programs) | [The Next Banker](https://www.acbjobs.com.vn/pages/the-next-banker) | Thực tập | Tài chính | 🔴 Đã đóng | 2026 | 01/10/2026 | 12/12/2026 |
 | Sophia University | [Sophia University Benefactors' \(Adachi\) Scholarship](https://piloti.sophia.ac.jp/eng/scholarships1/scholraship_e0005/) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | 11/11/2026 | 11/12/2026 |

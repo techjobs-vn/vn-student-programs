@@ -2470,8 +2470,8 @@
       "name": "F88",
       "slug": "f88"
     },
-    "official_url": "https://nhansu.f88.vn/itfreshers2026",
-    "description": "Chương trình 6 tháng đào tạo và thực chiến, sau đó vào Growth Track 2 năm, dành cho sinh viên năm cuối hoặc người dưới 2 năm kinh nghiệm CNTT đã biết lập trình cơ bản.",
+    "official_url": "https://nhansu.f88.vn/itfreshers2027",
+    "description": "Chương trình 6 tháng đào tạo và thực chiến, sau đó vào Growth Track 2 năm, dành cho sinh viên năm cuối hoặc người dưới 1 năm kinh nghiệm CNTT đã biết lập trình cơ bản.",
     "tracks": [
       "Developer (Frontend/Backend/Backbone)",
       "Business Analyst / Data / UI-UX / Tester",
@@ -2481,13 +2481,13 @@
       "tech"
     ],
     "duration": "6 tháng đào tạo và thực chiến, sau đó Growth Track 2 năm",
-    "eligibility": "Sinh viên năm cuối hoặc người trẻ dưới 2 năm kinh nghiệm ngành CNTT, khoa học máy tính, khoa học dữ liệu, đã có nền tảng lập trình cơ bản.",
+    "eligibility": "Sinh viên năm cuối hoặc người trẻ dưới 1 năm kinh nghiệm ngành CNTT, khoa học máy tính, khoa học dữ liệu, đã có nền tảng lập trình cơ bản.",
     "recurring": "multiple",
     "active": true,
     "is_visible": true,
     "source": "routine",
     "added_at": "2026-10-01",
-    "updated_at": "2026-10-04"
+    "updated_at": "2026-12-25"
   },
   {
     "slug": "luvina-academy",
@@ -12002,5 +12002,153 @@
     "added_at": "2026-10-29",
     "updated_at": "2026-10-29",
     "notes": "Chưa thấy trang CDFresh trên domain Unilever; ngày lấy từ tin của UEH và NEU. Đăng ký qua bit.ly/CDFresh2027."
+  },
+  {
+    "slug": "nestle-sparkthenext-leaders",
+    "name": "Nestlé #SparkTheNext Leaders Program",
+    "type": "management_trainee",
+    "company": {
+      "name": "Nestlé Việt Nam",
+      "slug": null,
+      "domain": "nestle.com.vn"
+    },
+    "official_url": "https://www.nestle.com.vn/vi/jobs/students-graduates/nestle-spark-the-next-leaders-program",
+    "description": "Chương trình quản trị viên tập sự của Nestlé Việt Nam cho sinh viên năm cuối hoặc mới tốt nghiệp, với các nhánh kinh doanh, marketing, IT, tài chính, chuỗi cung ứng và nhà máy.",
+    "tracks": [
+      "Sales Field",
+      "E-commerce",
+      "Trade Marketing",
+      "Brand Marketing",
+      "Consumer Marketing & Services",
+      "Information Technology",
+      "Engineering",
+      "Finance & Control",
+      "Supply Chain",
+      "Factory Supply Chain",
+      "Factory Human Resources",
+      "Production",
+      "Quality Assurance"
+    ],
+    "fields": [
+      "tech",
+      "engineering",
+      "finance",
+      "business",
+      "operations",
+      "hr"
+    ],
+    "eligibility": "Sinh viên năm cuối hoặc mới tốt nghiệp dưới 1 năm kinh nghiệm, GPA từ 2.8/4, đi làm full-time từ tháng 5/2027.",
+    "recurring": "yearly",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-11-25",
+    "updated_at": "2026-12-25",
+    "notes": "Trang chính thức ghi Round 1: 12/11–19/12/2026; đi làm từ 05/2027.",
+    "duration": "18 tháng luân chuyển"
+  },
+  {
+    "slug": "techcombank-corporate-rm-accelerator",
+    "name": "Techcombank Corporate Relationship Management Associate",
+    "type": "graduate",
+    "company": {
+      "name": "Techcombank",
+      "slug": "techcombank"
+    },
+    "official_url": "https://tuyendung.techcombankjobs.com/corporate-rm-accelerator-program",
+    "description": "Chương trình 18 tháng, luân chuyển 3 vị trí, đào tạo chuyên viên quan hệ khách hàng doanh nghiệp tại khối CIBG của Techcombank.",
+    "fields": [
+      "finance"
+    ],
+    "eligibility": "Cử nhân Quản trị kinh doanh, Tài chính – Ngân hàng, Thống kê hoặc ngành liên quan; trang chính thức nêu 1–3 năm kinh nghiệm và có nhận người mới tốt nghiệp; IELTS 6.0 hoặc tương đương.",
+    "duration": "18 tháng",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-18",
+    "updated_at": "2026-12-25",
+    "notes": "Ngày lấy từ tin jobs.neu.edu.vn; trang chính thức không nêu ngày. Nhắm tới người có 1–3 năm kinh nghiệm, có nhận fresher. Địa điểm Hà Nội, TP.HCM."
+  },
+  {
+    "slug": "elcom-e-gen-talent",
+    "name": "Elcom E-GEN Talent Program",
+    "type": "internship",
+    "company": {
+      "name": "Elcom Corporation",
+      "slug": null,
+      "domain": "elcom.com.vn"
+    },
+    "official_url": "https://www.elcom.com.vn/elcom-egen-season4",
+    "description": "Chương trình thực tập khoảng 6 tháng theo dự án (GEOTWIN, camera hành trình AI), có cơ hội trở thành nhân viên chính thức; mùa 4.",
+    "tracks": [
+      "Software",
+      "Artificial Intelligence",
+      "Solution Engineer",
+      "Product Development",
+      "Embedded AIoT"
+    ],
+    "fields": [
+      "tech"
+    ],
+    "eligibility": "Sinh viên năm cuối hoặc sắp tốt nghiệp ngành CNTT, toán tin, tự động hoá, điện tử viễn thông; GPA từ 3.2, tiếng Anh tốt.",
+    "duration": "Khoảng 6 tháng",
+    "recurring": "yearly",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-18",
+    "updated_at": "2026-12-25",
+    "notes": "Trang chính thức ghi mở đơn 01/12–31/12/2026, thực tập dự kiến 6 tháng, có trợ cấp; có thể đóng sớm khi đủ ứng viên."
+  },
+  {
+    "slug": "nus-iris",
+    "name": "Internship and Research Immersion in Singapore (IRIS) @NUS",
+    "type": "internship",
+    "company": {
+      "name": "National University of Singapore",
+      "slug": null,
+      "domain": "nus.edu.sg"
+    },
+    "official_url": "https://nusgs.nus.edu.sg/page/irisnus/",
+    "description": "Thực tập nghiên cứu 2–3 tháng tại Đại học Quốc gia Singapore cho sinh viên đại học và học viên thạc sĩ từ ASEAN và các nước khác, có trợ cấp, hỗ trợ đi lại và chỗ ở.",
+    "fields": [
+      "general"
+    ],
+    "duration": "2–3 tháng",
+    "eligibility": "Sinh viên đại học (đã học ít nhất 2 năm) hoặc học viên thạc sĩ toàn thời gian, GPA từ 3.5/4.0; không nhận sinh viên đang học tại NUS.",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-25",
+    "notes": "Thực tập nghiên cứu ở Singapore, không phải nhà tuyển dụng tại Việt Nam. Trang NUS ghi hạn 08/01/2027 23:59 giờ Singapore, thư giới thiệu hạn 15/01/2027; trợ cấp 1.200 SGD mỗi tháng, hỗ trợ đi lại và chỗ ở."
+  },
+  {
+    "slug": "vng-game-product-owner-fresher",
+    "name": "VNG Game Product Owner Fresher (GPOF)",
+    "type": "fresher",
+    "company": {
+      "name": "VNG",
+      "slug": "vng"
+    },
+    "official_url": "https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027",
+    "description": "Chương trình fresher 12 tuần toàn thời gian tại Hà Nội, đào tạo vai trò Game Product Owner cho sinh viên năm cuối và người mới tốt nghiệp thuộc mọi ngành.",
+    "tracks": [
+      "Game Product Owner"
+    ],
+    "fields": [
+      "business"
+    ],
+    "duration": "12 tuần",
+    "eligibility": "Sinh viên năm cuối hoặc tốt nghiệp không quá 1 năm, mọi ngành, tiếng Anh khoảng IELTS 6.5, làm toàn thời gian tại Hà Nội.",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "manual",
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "notes": "GPOF 2027: mở đơn 14/12/2026, hạn nộp CV vòng 1 là 05/01/2027; bắt đầu 22/02/2027; trợ cấp từ 10 triệu VNĐ mỗi tháng."
   }
 ]
