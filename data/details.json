@@ -4322,27 +4322,27 @@
   },
   {
     "program_slug": "f88-it-freshers",
-    "overview": "F88 IT Freshers 2026 là chương trình tuyển dụng và phát triển nhân sự công nghệ trẻ của F88, dành cho sinh viên năm cuối và người có dưới 2 năm kinh nghiệm trong ngành CNTT. Giai đoạn đầu kéo dài 6 tháng, gồm 1 tháng đào tạo nền tảng, 3 tháng làm đề tài nhóm trong môi trường mô phỏng có mentor kèm 1:1, và 2 tháng tham gia dự án trọng điểm. Sau đó, học viên trở thành nhân viên chính thức và vào Growth Track 2 năm, được đánh giá năng lực và thu nhập 6 tháng một lần.",
+    "overview": "F88 IT Freshers là chương trình phát triển tài năng công nghệ của F88 dành cho sinh viên năm cuối và người trẻ có dưới 1 năm kinh nghiệm. Đợt 2027 mở 5 vị trí chuyên biệt: Data Scientist, Data Engineer, SQL Developer, Security Operations Center và Penetration Tester. Lộ trình gồm 1 tháng đào tạo 5 tầng năng lực, 3 tháng làm dự án nhóm cùng mentor trong môi trường mô phỏng, rồi 2 năm fast-track tham gia các dự án chiến lược của F88.",
     "eligibility": [
-      "Sinh viên năm cuối hoặc người trẻ có dưới 2 năm kinh nghiệm làm việc",
-      "Thuộc ngành Công nghệ thông tin, Khoa học máy tính, Khoa học dữ liệu hoặc ngành liên quan",
-      "Có kiến thức lập trình cơ bản (Backend, Frontend hoặc Data)",
-      "Có tư duy logic, khả năng phân tích và giải quyết vấn đề, tinh thần tự học và chủ động",
-      "Muốn gắn bó lâu dài và phát triển chuyên sâu trong lĩnh vực công nghệ, đặc biệt là Fintech"
+      "Sinh viên năm cuối hoặc người trẻ có dưới 1 năm kinh nghiệm",
+      "Tốt nghiệp chuyên ngành liên quan tới Công nghệ thông tin",
+      "Có kiến thức và nền tảng lập trình cơ bản (Backend, An toàn thông tin hoặc Data)",
+      "Có kinh nghiệm ứng dụng AI trong công việc hoặc dự án, kể cả dự án cá nhân",
+      "Muốn phát triển chuyên sâu trong môi trường Fintech"
     ],
     "benefits": [
-      "Được đào tạo theo mô hình 5 tầng năng lực: nghiệp vụ, phát triển sản phẩm, dữ liệu, hệ thống và an toàn thông tin, vận hành CNTT",
-      "Có mentor kèm 1:1 là PO, Tech Lead hoặc Data Lead trong suốt giai đoạn làm đề tài mô phỏng",
-      "Được thử các vị trí trong 3 nhóm công việc và 12 value stream trước khi chọn vị trí chính thức",
-      "Thu nhập tăng tới 50% ở giai đoạn dự án trọng điểm, có cơ hội tăng gấp đôi sau 6 tháng tùy năng lực",
-      "Sau khi lên chính thức, được đánh giá năng lực và điều chỉnh thu nhập 6 tháng một lần, có thể luân chuyển giữa các domain",
-      "Có bảo hiểm sức khỏe, khám sức khỏe định kỳ, tư vấn sức khỏe online và tối đa 23 ngày nghỉ mỗi năm tùy vị trí"
+      "Thu nhập gắn với năng lực, có cơ hội tăng gấp đôi sau 4 tháng",
+      "Thưởng cuối năm lên tới 5 tháng lương",
+      "Được đánh giá năng lực và có cơ hội điều chỉnh thu nhập hằng năm từ khi lên chính thức",
+      "Mentor là lãnh đạo, PO, Data Lead đồng hành trong suốt chương trình",
+      "Tham gia các dự án như Core Lending, Core Insurance, Lakehouse và nền tảng trải nghiệm khách hàng",
+      "Bảo hiểm sức khỏe, khám sức khỏe thường niên và tối đa 23 ngày nghỉ mỗi năm tùy vị trí"
     ],
     "selection_process": [
-      "Vòng 1: Nộp hồ sơ online và sàng lọc hồ sơ",
-      "Vòng 2: Làm bài trắc nghiệm đánh giá kiến thức, tư duy và mức độ phù hợp văn hóa",
-      "Vòng 3: Phỏng vấn trực tiếp với bộ phận nhân sự và đơn vị phụ trách",
-      "Vòng 4: Nhận việc, tham gia chương trình đào tạo và được đánh giá thực tế"
+      "Vòng 1: nộp hồ sơ online, hạn 15/02/2027",
+      "Vòng 2: trắc nghiệm đánh giá kiến thức, tư duy và mức độ phù hợp văn hóa",
+      "Vòng 3: phỏng vấn trực tiếp với đại diện nhân sự và đơn vị phụ trách",
+      "Nhận việc ngày 25/02/2027"
     ],
     "locations": [
       "Hà Nội",
@@ -4350,32 +4350,32 @@
     ],
     "faq": [
       {
-        "q": "Hạn nộp hồ sơ đợt 2026 là khi nào?",
-        "a": "Hạn ứng tuyển là ngày 05/03/2026. Ứng viên trúng tuyển bắt đầu đi làm từ ngày 25/03/2026."
+        "q": "Hạn nộp hồ sơ đợt 2027 là khi nào?",
+        "a": "Hạn ứng tuyển là 15/02/2027. Người trúng tuyển gia nhập đội ngũ vào ngày 25/02/2027."
       },
       {
-        "q": "Có những nhóm công việc nào để chọn?",
-        "a": "Có 3 nhóm: Phát triển hệ thống (Frontend, Backend, Backbone), Phân tích nghiệp vụ (BA, Data, UI/UX, Tester) và Hệ thống – nền tảng CNTT (System, IT Security, Data Engineer)."
+        "q": "Đợt 2027 tuyển những vị trí nào?",
+        "a": "Có 5 vị trí: Data Scientist, Data Engineer, SQL Developer, Security Operations Center (SOC) và Penetration Tester."
+      },
+      {
+        "q": "Có được ứng tuyển nhiều vị trí không?",
+        "a": "Có. Trong đơn, bạn được chọn 2 vị trí và xếp thứ tự ưu tiên."
+      },
+      {
+        "q": "Lộ trình sau khi trúng tuyển thế nào?",
+        "a": "1 tháng đào tạo 5 tầng năng lực, 3 tháng làm dự án nhóm cùng mentor trong môi trường mô phỏng, sau đó là 2 năm fast-track với cơ hội lên Senior."
       },
       {
         "q": "Có cần kinh nghiệm làm việc trước không?",
-        "a": "Không bắt buộc. Chương trình nhận sinh viên năm cuối và người có dưới 2 năm kinh nghiệm, miễn là đã có nền tảng lập trình cơ bản."
-      },
-      {
-        "q": "Có được ứng tuyển nhiều nhóm cùng lúc không?",
-        "a": "Có. Trong đơn ứng tuyển, bạn có thể xếp thứ tự ưu tiên cho các nhóm, hoặc chỉ chọn một nhóm duy nhất."
-      },
-      {
-        "q": "Sau 6 tháng đào tạo thì sao?",
-        "a": "Học viên trở thành nhân viên chính thức của F88 và vào Growth Track 2 năm, được đánh giá năng lực và thu nhập 6 tháng một lần."
+        "a": "Không bắt buộc. Chương trình nhận sinh viên năm cuối và người có dưới 1 năm kinh nghiệm, miễn là đã có nền tảng lập trình cơ bản."
       }
     ],
     "sources": [
-      "https://nhansu.f88.vn/itfreshers2026",
-      "https://ybox.vn/tuyen-dung/hn-chuong-trinh-tuyen-dung-va-phat-trien-nhan-tai-cong-nghe-tre-it-freshers-2026-tai-cong-ty-he-thong-dich-vu-tai-chinh-f88-developer-system-and-platform-business-analyst-data-ui-ux-tester-6971e6f80c774205b64de8a3"
+      "https://nhansu.f88.vn/itfreshers2027",
+      "https://vieclam.uet.vnu.edu.vn/it-freshers-2027-chuong-trinh-tuyen-dung-va-phat-trien-nhan-tai-cong-nghe-tre-cua-f88-jxi6886483"
     ],
     "confidence": "high",
-    "updated_at": "2026-10-09"
+    "updated_at": "2026-12-25"
   },
   {
     "program_slug": "f88-next-gen",
@@ -21386,5 +21386,262 @@
     ],
     "confidence": "high",
     "updated_at": "2026-10-17"
+  },
+  {
+    "program_slug": "elcom-e-gen-talent",
+    "overview": "E-GEN Talent Program là chương trình thực tập công nghệ của Elcom, mùa 4 có chủ đề “Twin in Motion”. Chương trình dành cho sinh viên năm cuối hoặc sắp tốt nghiệp các ngành công nghệ. Thực tập sinh tham gia một trong hai dự án Digital Twin: GEOTWIN (nền tảng bản sao số không gian tích hợp AI) và hệ thống camera hành trình tích hợp AI. Thời gian thực tập dự kiến 6 tháng, có thể kéo dài tới khoảng 1 năm theo tiến độ dự án, và có cơ hội trở thành nhân viên chính thức.",
+    "eligibility": [
+      "Sinh viên năm cuối hoặc sắp tốt nghiệp ngành CNTT, Khoa học máy tính, Toán Tin, Tự động hóa, Điện tử – Viễn thông hoặc ngành liên quan",
+      "GPA từ 3.2 trở lên, ưu tiên ứng viên có dự án cá nhân",
+      "Sử dụng tiếng Anh ở mức khá",
+      "Tham gia được tối thiểu 70% số buổi làm việc mỗi tuần",
+      "Đam mê công nghệ, tư duy logic tốt, chủ động và có trách nhiệm"
+    ],
+    "benefits": [
+      "Có trợ cấp thực tập và thưởng theo thành tích",
+      "Được chuyên gia công nghệ của Elcom kèm cặp, định hướng cá nhân và đánh giá định kỳ",
+      "Làm dự án thực tế trong các lĩnh vực giao thông thông minh, chuyển đổi số, viễn thông, an ninh quốc phòng",
+      "Có cơ hội trở thành nhân viên chính thức khi công ty có nhu cầu tuyển, kể cả khi chưa tốt nghiệp",
+      "Bữa trưa miễn phí tại canteen, tham gia câu lạc bộ và hoạt động nội bộ"
+    ],
+    "selection_process": [
+      "Vòng 1 – Định danh: gửi CV, hội đồng đánh giá thành tích học tập, kinh nghiệm, dự án cá nhân và hoạt động ngoại khóa",
+      "Vòng 2 – Giải mã: phỏng vấn chuyên môn và kỹ năng mềm với mentor, chuyên gia công nghệ của Elcom",
+      "Vòng 3 – Khai phá: nhận thư mời, trở thành E-GENee và tham gia dự án thực tế"
+    ],
+    "locations": [
+      "Hà Nội"
+    ],
+    "faq": [
+      {
+        "q": "Hạn nộp hồ sơ mùa 4 là khi nào?",
+        "a": "Đơn đăng ký mở từ 01/12 đến 31/12/2026. Elcom có thể phỏng vấn ngay trong thời gian mở đơn và đóng sớm khi tìm được ứng viên phù hợp."
+      },
+      {
+        "q": "Mùa 4 tuyển những vị trí nào?",
+        "a": "Có 5 vị trí thuộc 2 dự án. Dự án GEOTWIN tuyển Software, Artificial Intelligence và Solution Engineer. Dự án camera hành trình tích hợp AI tuyển Product Development và Embedded (AIoT)."
+      },
+      {
+        "q": "Chương trình kéo dài bao lâu?",
+        "a": "Dự kiến 6 tháng, có thể kéo dài tới khoảng 1 năm tùy mục tiêu và lộ trình thực tế của dự án. Tháng đầu là giai đoạn hội nhập, từ tháng thứ hai thực tập sinh tham gia dự án."
+      },
+      {
+        "q": "Thực tập xong có được nhận chính thức không?",
+        "a": "Sau thời gian thực tập dự kiến 6 tháng, thực tập sinh có cơ hội trở thành nhân viên chính thức của Elcom."
+      }
+    ],
+    "sources": [
+      "https://www.elcom.com.vn/elcom-egen-season4",
+      "https://jobs.neu.edu.vn/jobs/e-gen-talent-program-season-4-elcom-corporation-1202612161531"
+    ],
+    "confidence": "high",
+    "updated_at": "2026-12-25"
+  },
+  {
+    "program_slug": "vng-game-product-owner-fresher",
+    "overview": "Game Product Owner Fresher 2027 (GPOF 2027) là chương trình fresher 12 tuần toàn thời gian của ZingPlay Game Studios, một studio game thuộc VNG, tổ chức tại Hà Nội. Chương trình tìm và đào tạo Product Owner cho game: người nghiên cứu thị trường, định hình chiến lược và đưa game tới người chơi. Fresher làm trên game đang vận hành, có mentor hướng dẫn, và bảo vệ kết quả cuối khóa để được xét lên nhân viên chính thức. Chương trình nhận sinh viên năm cuối hoặc người mới ra trường thuộc mọi ngành.",
+    "eligibility": [
+      "Hoàn thành chương trình học từ tháng 03/2027, hoặc đã tốt nghiệp không quá 1 năm",
+      "Dưới 1 năm kinh nghiệm làm việc liên quan đến chuyên môn",
+      "Làm việc toàn thời gian tại VNG Hà Nội từ 22/02/2027, suốt 12 tuần",
+      "Tiếng Anh tương đương IELTS 6.5 trở lên, không yêu cầu nộp chứng chỉ",
+      "Mọi ngành học; không cần kinh nghiệm làm Product Owner hay kinh nghiệm trong lĩnh vực game"
+    ],
+    "benefits": [
+      "Thu nhập từ 10 triệu đồng mỗi tháng trong 12 tuần, có trợ cấp cơm trưa",
+      "Được cấp MacBook từ ngày đầu, làm việc 5 ngày mỗi tuần",
+      "Triển khai trên game đang vận hành, chạy quảng cáo với ngân sách thật",
+      "Được mentor bởi những người trực tiếp phát triển sản phẩm, có cơ hội trình bày ý tưởng với CEO",
+      "Đạt đánh giá cuối khóa thì gia nhập đội ngũ Product Owner của ZingPlay"
+    ],
+    "selection_process": [
+      "Vòng 1: nộp CV (PDF) và trả lời câu hỏi trong form online, từ 14/12/2026 đến 05/01/2027",
+      "Quy trình gồm 4 vòng; Vòng 3 và Vòng 4 diễn ra tại văn phòng VNG Hà Nội, địa điểm Vòng 2 thông báo sau",
+      "Người trúng tuyển bắt đầu chương trình 12 tuần từ 22/02/2027"
+    ],
+    "locations": [
+      "Hà Nội"
+    ],
+    "stipend": "Từ 10 triệu đồng mỗi tháng trong 12 tuần của chương trình, kèm trợ cấp cơm trưa.",
+    "faq": [
+      {
+        "q": "Hạn nộp hồ sơ GPOF 2027 là khi nào?",
+        "a": "Hạn nộp CV vòng 1 là 05/01/2027. Đơn mở từ 14/12/2026 và chương trình dự kiến bắt đầu ngày 22/02/2027."
+      },
+      {
+        "q": "Không học CNTT hay Kinh tế có ứng tuyển được không?",
+        "a": "Được. Chương trình nhận mọi ngành và không yêu cầu bằng chuyên ngành Công nghệ thông tin hay Kinh tế."
+      },
+      {
+        "q": "Product Owner ở ZingPlay làm gì?",
+        "a": "Product Owner nghiên cứu thị trường, định hình chiến lược, đưa game tới người chơi và chịu trách nhiệm về kết quả tăng trưởng của game."
+      },
+      {
+        "q": "Ở tỉnh khác có được hỗ trợ đi lại, ăn ở không?",
+        "a": "Không. Chương trình không hỗ trợ chi phí đi lại hay ăn ở; ứng viên tự sắp xếp để có mặt ở các vòng offline và suốt 12 tuần tại Hà Nội."
+      },
+      {
+        "q": "Có cần nộp chứng chỉ tiếng Anh không?",
+        "a": "Không. Chương trình yêu cầu khả năng tiếng Anh tương đương IELTS 6.5 trở lên nhưng không yêu cầu nộp chứng chỉ."
+      }
+    ],
+    "sources": [
+      "https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027"
+    ],
+    "confidence": "high",
+    "updated_at": "2026-12-25"
+  },
+  {
+    "program_slug": "techcombank-corporate-rm-accelerator",
+    "overview": "Techcombank Corporate Relationship Management Associate là chương trình phát triển nhân tài trẻ lần đầu được mở riêng cho Khối Ngân hàng Doanh nghiệp và Định chế Tài chính (CIBG) của Techcombank. Trong 18 tháng, học viên luân chuyển qua 3 vị trí để chuẩn bị cho vai trò chuyên viên quan hệ khách hàng doanh nghiệp (Corporate RM). Chương trình nhắm tới ứng viên có 1–3 năm kinh nghiệm phục vụ khách hàng doanh nghiệp và có nhận người mới tốt nghiệp.",
+    "eligibility": [
+      "Có 1–3 năm kinh nghiệm tại đơn vị kinh doanh trực tiếp phục vụ khách hàng doanh nghiệp; người mới tốt nghiệp cũng được ứng tuyển",
+      "Cử nhân Quản trị kinh doanh, Tài chính – Ngân hàng, Phân tích thống kê, hoặc tốt nghiệp trường top",
+      "Tiếng Anh tương đương IELTS 6.0; biết tiếng Trung hoặc tiếng Hàn (HSK 4, TOPIK 4) là lợi thế",
+      "Hiểu quy định ngân hàng, pháp lý doanh nghiệp và sản phẩm cho khách hàng doanh nghiệp",
+      "Thích công việc kinh doanh, sẵn sàng nhận việc khó và làm việc với khách hàng cấp cao",
+      "Có kiến thức cơ bản về Data và AI"
+    ],
+    "benefits": [
+      "Lộ trình phát triển 18 tháng, chuẩn bị cho vai trò Corporate RM",
+      "Được một RM giàu kinh nghiệm (bậc 3–4, ít nhất 3 năm ở vị trí hiện tại) kèm 1:1",
+      "Làm việc với danh mục khách hàng thật ở cả mảng cho vay và phi tín dụng",
+      "Làm việc gần với lãnh đạo CIBG: giám đốc trung tâm, quản lý và trưởng vùng",
+      "Lương thưởng và phúc lợi cạnh tranh"
+    ],
+    "locations": [
+      "Hà Nội",
+      "TP.HCM"
+    ],
+    "faq": [
+      {
+        "q": "Hạn ứng tuyển là khi nào?",
+        "a": "Theo tin đăng trên cổng việc làm của Đại học Kinh tế Quốc dân, thời gian ứng tuyển là 16/12/2026 đến 08/01/2027. Trang chính thức của Techcombank không nêu ngày."
+      },
+      {
+        "q": "Mới tốt nghiệp có ứng tuyển được không?",
+        "a": "Được. Chương trình nêu yêu cầu 1–3 năm kinh nghiệm nhưng ghi rõ mở cho người mới tốt nghiệp."
+      },
+      {
+        "q": "Chương trình kéo dài bao lâu?",
+        "a": "18 tháng, với 3 đợt luân chuyển trong Khối Ngân hàng Doanh nghiệp của Techcombank."
+      },
+      {
+        "q": "Công việc gồm những gì?",
+        "a": "Học viên hỗ trợ nghiên cứu thị trường và khách hàng, chăm sóc và phát triển quan hệ khách hàng doanh nghiệp, chuẩn bị đề xuất sản phẩm cùng RM và kiểm tra thông tin khách hàng (KYC)."
+      }
+    ],
+    "sources": [
+      "https://tuyendung.techcombankjobs.com/corporate-rm-accelerator-program",
+      "https://jobs.neu.edu.vn/jobs/techcombank-corporate-relationship-management-associate-techcombank-1202612171515"
+    ],
+    "confidence": "high",
+    "updated_at": "2026-12-25"
+  },
+  {
+    "program_slug": "nus-iris",
+    "overview": "Internship and Research Immersion in Singapore (IRIS) @NUS là chương trình thực tập nghiên cứu do NUS Graduate School, Đại học Quốc gia Singapore tổ chức. Chương trình được tài trợ toàn phần, kéo dài 2 đến 3 tháng, nhận sinh viên đại học và học viên thạc sĩ xuất sắc thuộc mọi ngành từ ASEAN và các nước khác. Người tham gia làm việc trong phòng thí nghiệm hoặc nhóm nghiên cứu dưới sự hướng dẫn của giảng viên NUS. Chương trình ưu tiên ứng viên ASEAN.",
+    "eligibility": [
+      "GPA tổng hoặc GPA chuyên ngành từ 3.5 trên thang 4.0",
+      "Đang học toàn thời gian chương trình cử nhân hoặc thạc sĩ và giữ tư cách sinh viên tại trường nhà suốt thời gian tham gia",
+      "Sinh viên đại học phải học xong ít nhất 2 năm trước khi chương trình bắt đầu",
+      "Có quan tâm thực sự tới nghiên cứu học thuật; chưa có kinh nghiệm nghiên cứu vẫn được nộp",
+      "Sinh viên đang học tại NUS không được tham gia"
+    ],
+    "benefits": [
+      "Trợ cấp 1.200 SGD mỗi tháng",
+      "Hỗ trợ đi lại 600 SGD",
+      "Chỗ ở miễn phí trong khuôn viên trường",
+      "Được giảng viên NUS hướng dẫn trong suốt kỳ thực tập",
+      "Chứng nhận hoàn thành do NUS Graduate School cấp",
+      "Không mất phí nộp hồ sơ và phí chương trình"
+    ],
+    "selection_process": [
+      "Nộp hồ sơ trên hệ thống tuyển sinh sau đại học của NUS trước 23:59 ngày 08/01/2027 (giờ Singapore)",
+      "Hồ sơ gồm bảng điểm, CV tối đa 2 trang A4 và bài luận cá nhân về kinh nghiệm học tập, nghiên cứu",
+      "Hai thư giới thiệu phải tới trước ngày 15/01/2027",
+      "Chọn tối đa 3 giảng viên hướng dẫn mong muốn từ danh sách dự án",
+      "Kết quả công bố trong tuần 05/04/2027; kết quả là cuối cùng, không xét khiếu nại"
+    ],
+    "locations": [
+      "Singapore"
+    ],
+    "stipend": "1.200 SGD mỗi tháng, thêm 600 SGD hỗ trợ đi lại và chỗ ở miễn phí trong trường.",
+    "faq": [
+      {
+        "q": "Hạn nộp hồ sơ là khi nào?",
+        "a": "Hạn nộp là 23:59 ngày 08/01/2027 theo giờ Singapore. Hai thư giới thiệu cần tới trước ngày 15/01/2027."
+      },
+      {
+        "q": "Chương trình diễn ra vào thời gian nào?",
+        "a": "Có ba lựa chọn trong năm 2027: 24/05–23/07 (2 tháng), 02/08–01/10 (2 tháng) hoặc 02/08–29/10 (3 tháng). Đợt tháng 5 có nhiều suất hơn đợt tháng 8."
+      },
+      {
+        "q": "Chưa từng làm nghiên cứu có nộp được không?",
+        "a": "Được. Trang chương trình ghi rõ chưa có kinh nghiệm nghiên cứu vẫn được chấp nhận, miễn là có quan tâm thực sự tới nghiên cứu học thuật."
+      },
+      {
+        "q": "Giảng viên hướng dẫn được chọn thế nào?",
+        "a": "Ứng viên nêu lĩnh vực nghiên cứu và chọn tối đa 3 giảng viên từ danh sách dự án. Việc ghép dựa trên mối quan tâm của ứng viên và công việc đang có của giảng viên, không bảo đảm đúng nguyện vọng."
+      }
+    ],
+    "sources": [
+      "https://nusgs.nus.edu.sg/page/irisnus/"
+    ],
+    "confidence": "high",
+    "updated_at": "2026-12-25"
+  },
+  {
+    "program_slug": "nestle-sparkthenext-leaders",
+    "overview": "Nestlé #SparkTheNext Leaders Program (NSLP) là chương trình quản trị viên tập sự của Nestlé Việt Nam dành cho sinh viên năm cuối và người mới tốt nghiệp có dưới 1 năm kinh nghiệm làm việc toàn thời gian. Chương trình luân chuyển trong 18 tháng, riêng nhánh Sales là 12 tháng. Học viên luân chuyển qua các mảng trong bộ phận của mình và nhận dự án cho từng đợt. Đợt NSLP 2027 nhận hồ sơ từ 12/11 đến 19/12/2026, bắt đầu làm việc từ tháng 05/2027.",
+    "eligibility": [
+      "Sinh viên năm cuối hoặc đã tốt nghiệp, dưới 1 năm kinh nghiệm làm việc toàn thời gian",
+      "Bắt đầu làm việc toàn thời gian được từ tháng 05/2027",
+      "GPA từ 2.8/4 hoặc 7/10 trở lên",
+      "Tự tin sử dụng tiếng Anh và giao tiếp tốt",
+      "Có tư duy kinh doanh, khả năng phân tích và tư duy phản biện",
+      "Làm việc nhóm tốt, thích nghi nhanh và hướng tới kết quả"
+    ],
+    "benefits": [
+      "Gói đãi ngộ gồm lương tháng 13, tháng 14, bảo hiểm và phụ cấp",
+      "Các khóa đào tạo phát triển dành riêng cho học viên",
+      "Dẫn dắt các dự án có tác động thực tế",
+      "Học từ mentor, lãnh đạo và mạng lưới đồng nghiệp qua các sự kiện nội bộ"
+    ],
+    "selection_process": [
+      "Vòng 1: nộp hồ sơ và làm bài đánh giá online (12/11–19/12/2026)",
+      "Vòng 2: phỏng vấn sơ bộ (tháng 1–2/2027)",
+      "Vòng 3: Nestcamp, giải bài toán kinh doanh tại trung tâm đánh giá (tháng 3/2027)",
+      "Vòng 4: phỏng vấn cuối với hội đồng lãnh đạo (tháng 3/2027)",
+      "Nhận việc vào tháng 05/2027"
+    ],
+    "faq": [
+      {
+        "q": "Chương trình kéo dài bao lâu?",
+        "a": "18 tháng luân chuyển, riêng nhánh Sales là 12 tháng."
+      },
+      {
+        "q": "Có những nhánh nào để chọn?",
+        "a": "Brand Marketing, Consumer Market Intelligence, Sales (kênh truyền thống, kênh hiện đại, eCommerce, Trade Marketing), Supply Chain, Finance & Control, IT, Factory Human Resources, Engineering, Production và Quality Assurance."
+      },
+      {
+        "q": "Sinh viên năm cuối có ứng tuyển được không?",
+        "a": "Được, miễn là bảo đảm làm việc toàn thời gian từ tháng 05/2027."
+      },
+      {
+        "q": "Hạn nộp hồ sơ NSLP 2027 là khi nào?",
+        "a": "Vòng 1 nhận hồ sơ từ 12/11 đến 23:59 ngày 19/12/2026."
+      },
+      {
+        "q": "Đang ở nước ngoài có ứng tuyển được không?",
+        "a": "Được nếu đáp ứng điều kiện của chương trình, nhưng toàn bộ quá trình tuyển chọn diễn ra tại Việt Nam."
+      }
+    ],
+    "sources": [
+      "https://www.nestle.com.vn/vi/jobs/students-graduates/nestle-spark-the-next-leaders-program",
+      "https://jobs.neu.edu.vn/jobs/nestle-sparkthenext-leaders-program-management-trainee-2027-nestle-viet-nam-1202611240916"
+    ],
+    "confidence": "high",
+    "updated_at": "2026-12-25"
   }
 ]
