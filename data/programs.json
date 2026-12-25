@@ -2471,16 +2471,18 @@
       "slug": "f88"
     },
     "official_url": "https://nhansu.f88.vn/itfreshers2027",
-    "description": "Chương trình 6 tháng đào tạo và thực chiến, sau đó vào Growth Track 2 năm, dành cho sinh viên năm cuối hoặc người dưới 1 năm kinh nghiệm CNTT đã biết lập trình cơ bản.",
+    "description": "Chương trình fresher công nghệ của F88: 4 tháng đào tạo và thực chiến, sau đó vào lộ trình fast-track 2 năm, dành cho sinh viên năm cuối hoặc người dưới 1 năm kinh nghiệm CNTT đã biết lập trình cơ bản.",
     "tracks": [
-      "Developer (Frontend/Backend/Backbone)",
-      "Business Analyst / Data / UI-UX / Tester",
-      "System & Platform (System, IT Security, Data Engineer)"
+      "Data Scientist",
+      "Data Engineer",
+      "SQL Developer",
+      "Security Operations Center (SOC)",
+      "Penetration Tester"
     ],
     "fields": [
       "tech"
     ],
-    "duration": "6 tháng đào tạo và thực chiến, sau đó Growth Track 2 năm",
+    "duration": "4 tháng đào tạo và thực chiến, sau đó fast-track 2 năm",
     "eligibility": "Sinh viên năm cuối hoặc người trẻ dưới 1 năm kinh nghiệm ngành CNTT, khoa học máy tính, khoa học dữ liệu, đã có nền tảng lập trình cơ bản.",
     "recurring": "multiple",
     "active": true,
@@ -12123,7 +12125,7 @@
     "source": "routine",
     "added_at": "2026-12-24",
     "updated_at": "2026-12-25",
-    "notes": "Thực tập nghiên cứu ở Singapore, không phải nhà tuyển dụng tại Việt Nam. Trang NUS ghi hạn 08/01/2027 23:59 giờ Singapore, thư giới thiệu hạn 15/01/2027; trợ cấp 1.200 SGD mỗi tháng, hỗ trợ đi lại và chỗ ở."
+    "notes": "Thực tập nghiên cứu ở Singapore, không phải nhà tuyển dụng tại Việt Nam; chương trình ưu tiên ứng viên ASEAN. Trang NUS ghi hạn 08/01/2027 23:59 giờ Singapore, thư giới thiệu hạn 15/01/2027; trợ cấp 1.200 SGD mỗi tháng, hỗ trợ đi lại và chỗ ở."
   },
   {
     "slug": "vng-game-product-owner-fresher",
