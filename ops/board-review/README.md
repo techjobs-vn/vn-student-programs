@@ -2,7 +2,7 @@
 
 Chạy hằng ngày trên `le11` lúc 07:45 (giờ VN), sau khi các TinyFish monitor `vtp-board: …` chạy lúc 07:00.
 
-1. Lấy link mới trong `DAYS` ngày (mặc định 3) từ bảng `tinyfish_monitor_runs` trên prod (`job-hub/scripts/dev/query_prod_db.py --preset monitor-links`), bỏ link đã có trong `data/seen.jsonl`.
+1. Lấy link mới trong `DAYS` ngày (mặc định 3) từ bảng `tinyfish_monitor_runs` trên prod (`job-hub/scripts/dev/query_prod_db.py --preset monitor-links`), bỏ link đã có trong `data/seen.jsonl` và link đã xét ở một PR `board-review` chưa vào `main` (PR đang mở, hoặc PR đóng không merge trong `DAYS` + 1 ngày gần nhất).
 2. `claude -p` với [`prompt.md`](prompt.md): lọc, xác minh trang chính thức, sửa `data/` cho mục chắc chắn, ghi `.cache/board-review/result.json`. Claude không có quyền git.
 3. Script mở PR `claude/board-review-YYYY-MM-DD` (label `board-review`), chờ CI, pass thì squash merge. CI fail thì chuyển PR sang draft.
 4. Mục chưa chắc: lượt `claude -p` thứ hai với [`prompt-unsure.md`](prompt-unsure.md) trên `main` mới, mở **draft PR** `…-unsure` để người duyệt.

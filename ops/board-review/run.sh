@@ -99,20 +99,27 @@ for r in runs:
 json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
 EOF
 
-# Drop links already in seen.jsonl so a quiet day costs no Claude run.
-"$PYTHON" - "$CACHE/links.json" data/seen.jsonl <<'EOF'
+# URLs already reviewed in a board-review PR that is not on main: every open one (waiting for a
+# human) and those closed without merging in the look-back window. Their seen.jsonl lines never
+# reached main, so without this the same link is reviewed again on every run in the window.
+since="$("$PYTHON" -c 'import sys; from datetime import datetime, timedelta, timezone; print((datetime.now(timezone.utc) - timedelta(days=int(sys.argv[1]) + 1)).strftime("%Y-%m-%dT%H:%M:%SZ"))' "$DAYS")"
+gh pr list --label "$LABEL" --state all --limit 100 --json state,createdAt,body \
+  --jq ".[] | select(.state == \"OPEN\" or (.state == \"CLOSED\" and .createdAt >= \"$since\")) | .body" \
+  | { grep -oE 'https?://[^ )|>]+' || true; } | sort -u > "$CACHE/pending-urls.txt"
+
+# Drop links already in seen.jsonl or pending in such a PR, so a quiet day costs no Claude run.
+"$PYTHON" - "$CACHE/links.json" data/seen.jsonl "$CACHE/pending-urls.txt" <<'EOF'
 import json, sys
-path, seen_path = sys.argv[1], sys.argv[2]
-seen = {json.loads(l)["url"] for l in open(seen_path) if l.strip()}
-links = [l for l in json.load(open(path)) if l["url"] not in seen]
+path, seen_path, pending_path = sys.argv[1:4]
+norm = lambda u: u.strip().rstrip("/")
+seen = {norm(json.loads(l)["url"]) for l in open(seen_path) if l.strip()}
+seen |= {norm(l) for l in open(pending_path) if l.strip()}
+links = [l for l in json.load(open(path)) if norm(l["url"]) not in seen]
 json.dump(links, open(path, "w"), ensure_ascii=False, indent=1)
 EOF
 count="$("$PYTHON" -c 'import json,sys; print(len(json.load(open(sys.argv[1]))))' "$CACHE/links.json")"
 if [[ "$count" == 0 ]]; then log "no new links"; exit 0; fi
 log "$count new links"
-
-# URLs already waiting in open board-review draft PRs.
-gh pr list --label "$LABEL" --state open --json body --jq '.[].body' | grep -oE 'https?://[^ )|>]+' | sort -u > "$CACHE/pending-urls.txt" || true
 
 # 2. Review.
 run_claude prompt.md
