@@ -1923,3 +1923,17 @@
 {"url":"https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027","first_seen":"2026-12-25","verdict":"added","program_slug":"vng-game-product-owner-fresher"}
 {"url":"https://nhansu.f88.vn/itfreshers2027","first_seen":"2026-12-25","verdict":"duplicate","program_slug":"f88-it-freshers"}
 {"url":"https://nusgs.nus.edu.sg/page/irisnus/","first_seen":"2026-12-25","verdict":"duplicate","program_slug":"nus-iris"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/tuoi-tre-thu-do-trao-qua-khanh-thanh-phong-may-cho-em-tai-xa-minh-tan","first_seen":"2026-12-26","verdict":"rejected","reason":"tin từ thiện, không phải chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/am-ap-tinh-nguyen-mua-dong-cua-tuoi-tre-thu-do-tai-thon-hoang-ly-pa","first_seen":"2026-12-26","verdict":"rejected","reason":"tin tình nguyện, không phải chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/tuoi-tre-viet-nam-thap-nen-tri-an-ky-niem-80-nam-ngay-toan-quoc-khang-chien","first_seen":"2026-12-26","verdict":"rejected","reason":"tin sự kiện, không phải chương trình"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/dua-viec-hoc-tap-va-thuc-hanh-theo-bac-tro-thanh-viec-lam-thuong-xuyen-cua-tuoi-tre","first_seen":"2026-12-26","verdict":"rejected","reason":"tin phong trào đoàn"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/trung-uong-doan-xac-dinh-5-nhiem-vu-trong-tam-ve-tuyen-truyen-du-luan-xa-hoi-nam-2027","first_seen":"2026-12-26","verdict":"rejected","reason":"tin công tác Đoàn, không phải chương trình"}
+{"url":"https://vieclam.hub.edu.vn/portal/viec-lam/thuc-tap-sinh-sales-MTUwOA.html","first_seen":"2026-12-26","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.tmu.edu.vn/content-marketing-b2c-intern-tai-upbase-ecommerce-jxi6904249","first_seen":"2026-12-26","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://cepm.ftu.edu.vn/hop-tac-phat-trien/cepm-network/","first_seen":"2026-12-26","verdict":"rejected","reason":"trang mạng lưới hợp tác, không phải chương trình"}
+{"url":"https://httt.uit.edu.vn/tttn-danh-sach-bao-cao-tttn-ttdn-hoc-ky-1-nam-hoc-2026-2027/","first_seen":"2026-12-26","verdict":"rejected","reason":"danh sách báo cáo thực tập của khoa"}
+{"url":"https://soict.hust.edu.vn/thong-bao-tuyen-tro-giang-ky-2026-2.html","first_seen":"2026-12-26","verdict":"rejected","reason":"tuyển trợ giảng, việc bán thời gian trong trường"}
+{"url":"https://forum.uit.edu.vn/t/uel-tuyen-chuyen-vien-cham-soc-nguoi-hoc-van-con-dang-tuyen/165476","first_seen":"2026-12-26","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://www.fit.hcmus.edu.vn/tin-tuc/d/tma-tech-group-tuyen-dung-tester-intern-danh-cho-sinh-vien-nam-3-nam-4","first_seen":"2026-12-26","verdict":"rejected","reason":"tin thực tập một vị trí lẻ (cùng tin đã loại trên forum UIT)"}
+{"url":"https://vieclam.uet.vnu.edu.vn/brse-japanese-speaking-jxi6901226","first_seen":"2026-12-26","verdict":"rejected","reason":"tin tuyển một vị trí lẻ"}
+{"url":"https://f3-vn.joboko.com/vieclam.tmu.edu.vn/images/upload/TMU-Job-Fair-2027_-Shape-the-Future-1797938121.png","first_seen":"2026-12-26","verdict":"rejected","reason":"ảnh sự kiện ngày hội việc làm"}
