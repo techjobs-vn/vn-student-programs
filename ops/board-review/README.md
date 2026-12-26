@@ -23,4 +23,6 @@ Script tự `git reset --hard origin/main` trong clone riêng này, nên chính 
 
 Telegram: tạo `~/.config/vsp-bot/telegram.env` (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`). Chỉ bắn khi PR đã merge và có chương trình được thêm; chưa cấu hình thì bỏ qua.
 
+Đọc trang: Claude dùng `WebFetch` trước, trang nào cần JavaScript hoặc trả 403 thì gọi `node scripts/fetch-page.mjs <url>` (Nimble Extract: thử `render: "auto"`, markdown rỗng thì mở trình duyệt chờ 3 giây, vẫn rỗng thì lấy chữ trong HTML kể cả `iframe srcdoc`). Tạo `~/.config/vsp-bot/nimble.env` (`NIMBLE_API_KEY`); chưa cấu hình thì bot chỉ dùng `WebFetch`.
+
 Biến môi trường: `REPO_DIR`, `JOB_HUB_DIR`, `GH_USER`, `DAYS`, `CLAUDE_MODEL`, `KUBECONFIG`, `DRY_RUN=1` (commit local, không push).
