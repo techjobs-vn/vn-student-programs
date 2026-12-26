@@ -12,6 +12,7 @@ CLAUDE_BIN="${CLAUDE_BIN:-claude}"
 CLAUDE_MODEL="${CLAUDE_MODEL:-sonnet}"
 PYTHON="${PYTHON:-python3}"
 TELEGRAM_ENV_FILE="${TELEGRAM_ENV_FILE:-$HOME/.config/vsp-bot/telegram.env}"
+NIMBLE_ENV_FILE="${NIMBLE_ENV_FILE:-$HOME/.config/vsp-bot/nimble.env}"   # NIMBLE_API_KEY for scripts/fetch-page.mjs
 DRY_RUN="${DRY_RUN:-0}"                                   # 1 = review and commit locally, never push
 export KUBECONFIG="${KUBECONFIG:-$HOME/.kube/personal-infra.yaml}"
 export GH_TOKEN="${GH_TOKEN:-$(gh auth token --user "$GH_USER")}"
@@ -41,6 +42,11 @@ notify_telegram() {
     --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=$1" \
     --data-urlencode "disable_web_page_preview=true" >/dev/null || log "telegram send failed"
 }
+
+# scripts/fetch-page.mjs reads pages that WebFetch cannot (JavaScript, 403). Without a key the
+# review still runs, on WebFetch alone.
+[[ -f "$NIMBLE_ENV_FILE" ]] && { set -a; . "$NIMBLE_ENV_FILE"; set +a; }
+[[ -n "${NIMBLE_API_KEY:-}" ]] || log "NIMBLE_API_KEY not set: pages that need a browser will stay unread"
 
 reset_main() {
   git fetch -q origin
