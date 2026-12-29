@@ -12198,5 +12198,36 @@
     "added_at": "2026-12-29",
     "updated_at": "2026-12-29",
     "notes": "Khoá 2027: 9 suất, 6 vai trò ở 5 phòng ban, dự kiến bắt đầu tháng 3/2027; tối đa 5 suất chuyển chính thức."
+  },
+  {
+    "slug": "integrix-internship-program",
+    "name": "Integrix Technologies Internship Program",
+    "type": "internship",
+    "company": {
+      "name": "Integrix Technologies",
+      "slug": null,
+      "domain": "integrixtech.com"
+    },
+    "official_url": "https://integrixtech.com/integrix-internship-program-2027",
+    "description": "Thực tập online 16 tuần về AI, phần mềm, tích hợp hệ thống và tối ưu hoá, dành cho sinh viên Việt Nam năm 3, năm 4 hoặc mới tốt nghiệp ngành CNTT và ngành liên quan. Không có phụ cấp.",
+    "tracks": [
+      "AI & Data Science",
+      "Software Engineering",
+      "System Integration & Automation",
+      "Operations Research & Optimization",
+      "Business Analysis & Enterprise Solutions"
+    ],
+    "fields": [
+      "tech"
+    ],
+    "duration": "16 tuần kể từ buổi kick-off của từng nhóm",
+    "eligibility": "Sinh viên Việt Nam năm 3, năm 4 hoặc mới tốt nghiệp ngành Công nghệ thông tin và ngành liên quan.",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "notes": "Theo form đăng ký: thực tập không phụ cấp."
   }
 ]
