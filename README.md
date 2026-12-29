@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 29/12/2026 · dữ liệu thay đổi lần cuối: 29/12/2026 · 384 chương trình · 65 đang mở_
+_Kiểm tra: 29/12/2026 · dữ liệu thay đổi lần cuối: 29/12/2026 · 385 chương trình · 66 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -49,6 +49,7 @@ _Kiểm tra: 29/12/2026 · dữ liệu thay đổi lần cuối: 29/12/2026 · 3
 | [Masan Group](https://techjobs.vn/companies/masan?utm_source=github&utm_medium=vn-student-programs) | [Masan Group Elite Programme](https://masancareers.com/) | Thực tập | Kinh doanh – Marketing, Tài chính, Kiểm toán – Tư vấn, Nhân sự | 🟢 Đang mở | 2026 | 25/12/2026 | 25/01/2027 |
 | University of Oxford | [Reach Oxford Scholarship](https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford) | Học bổng | Tổng hợp | 🟢 Đang mở | 2027 | — | 26/01/2027 |
 | Gwangju Institute of Science and Technology \(GIST\) | [GIST College Scholarship \(International Undergraduate\)](https://ipa.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf) | Học bổng | Công nghệ, Kỹ thuật | 🟢 Đang mở | 2026 | 01/12/2026 | 29/01/2027 |
+| Integrix Technologies | [Integrix Technologies Internship Program](https://integrixtech.com/integrix-internship-program-2027) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | — | 31/01/2027 |
 | UrBox | [UrBox Internship Program \(Future Talent Program\)](https://talent.urbox.vn/job/hn-urbox-internship-program-2026-2027-4208) | Thực tập | Công nghệ, Kinh doanh – Marketing, Vận hành | 🟢 Đang mở | 2026 | — | 31/01/2027 |
 | Maastricht University | [UM NL Global Studies Scholarship](https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/um-nl-global-studies) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 01/10/2026 | 01/02/2027 |
 | [F88](https://techjobs.vn/companies/f88?utm_source=github&utm_medium=vn-student-programs) | [F88 IT Freshers](https://nhansu.f88.vn/itfreshers2027) | Fresher | Công nghệ | 🟢 Đang mở | 2027 | — | 15/02/2027 |
