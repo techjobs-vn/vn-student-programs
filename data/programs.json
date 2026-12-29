@@ -4530,25 +4530,36 @@
       "slug": null,
       "domain": "honda.com.vn"
     },
-    "official_url": "https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1086",
-    "description": "Chương trình thực tập khoảng 3 tháng ở mảng kỹ thuật và các phòng ban khác, dành cho sinh viên đại học năm 3, năm 4 có tiếng Anh tốt.",
+    "official_url": "https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1139",
+    "description": "Chương trình thực tập khoảng 3 tháng tại nhiều phòng ban của Honda Việt Nam, dành cho sinh viên đại học năm 3, năm 4 có tiếng Anh tốt.",
     "tracks": [
-      "Kỹ thuật",
-      "Các phòng ban khác của công ty"
+      "Kế toán",
+      "Pháp chế",
+      "Logistics",
+      "Cung ứng",
+      "Dịch vụ khách hàng",
+      "Quản lý chất lượng",
+      "Chiến lược sản xuất",
+      "Marketing",
+      "Kế hoạch kinh doanh"
     ],
     "fields": [
       "engineering",
+      "operations",
+      "business",
+      "finance",
+      "audit-consulting",
       "general"
     ],
-    "duration": "Khoảng 3 tháng (01/07–25/09/2026)",
-    "eligibility": "Sinh viên đại học năm 3, năm 4 đã hoàn thành chương trình học, dự kiến tốt nghiệp năm 2026, tiếng Anh tốt.",
+    "duration": "Khoảng 3 tháng (15/02–14/05/2027)",
+    "eligibility": "Sinh viên đại học năm 3, năm 4 ngành Kinh tế, Logistics, Kế toán, Tài chính, Kỹ thuật, Cơ khí, dự kiến tốt nghiệp năm 2027, tiếng Anh tốt.",
     "recurring": "multiple",
     "active": true,
     "is_visible": true,
     "source": "routine",
     "added_at": "2026-10-04",
-    "updated_at": "2026-10-04",
-    "notes": "Mỗi năm có nhiều mùa (2026 có Season 1 và Mùa 2). Trang id=1086 là vị trí Kỹ thuật của HFA 2026-S2; theo NEU, mùa này nhận sinh viên mọi chuyên ngành. NEU ghi hạn 12/06 nhưng trang chính thức ghi 03/06–18/06/2026."
+    "updated_at": "2026-12-29",
+    "notes": "Mỗi năm có nhiều mùa. HFA 2027 mùa 1: nộp hồ sơ 28/12/2026–06/01/2027, tuyển 41 người. Tin trên NEU ghi nhận mọi chuyên ngành, nhưng trang chính thức giới hạn các ngành nêu ở điều kiện."
   },
   {
     "slug": "aht-graduate-program",
@@ -12152,5 +12163,40 @@
     "added_at": "2026-12-25",
     "updated_at": "2026-12-25",
     "notes": "GPOF 2027: mở đơn 14/12/2026, hạn nộp CV vòng 1 là 05/01/2027; bắt đầu 22/02/2027; trợ cấp từ 10 triệu VNĐ mỗi tháng."
+  },
+  {
+    "slug": "masan-group-elite-programme",
+    "name": "Masan Group Elite Programme",
+    "type": "internship",
+    "company": {
+      "name": "Masan Group",
+      "slug": "masan",
+      "domain": "masangroup.com"
+    },
+    "official_url": "https://masancareers.com/",
+    "description": "Chương trình 6 tháng toàn thời gian tại TP.HCM với dự án kinh doanh thực tế, dành cho sinh viên năm 3, năm cuối và người mới tốt nghiệp; có cơ hội thành nhân viên chính thức.",
+    "tracks": [
+      "Investor Relations & Strategy",
+      "Multimedia Producer",
+      "Digital Legal",
+      "Finance Analytics",
+      "Treasury",
+      "HR Data & Intelligence"
+    ],
+    "fields": [
+      "business",
+      "finance",
+      "audit-consulting",
+      "hr"
+    ],
+    "duration": "6 tháng",
+    "eligibility": "Sinh viên năm 3, năm cuối hoặc mới tốt nghiệp có dưới 1 năm kinh nghiệm toàn thời gian, làm toàn thời gian tại TP.HCM.",
+    "recurring": "unknown",
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "notes": "Khoá 2027: 9 suất, 6 vai trò ở 5 phòng ban, dự kiến bắt đầu tháng 3/2027; tối đa 5 suất chuyển chính thức."
   }
 ]

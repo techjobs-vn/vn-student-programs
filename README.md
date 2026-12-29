@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 28/12/2026 · dữ liệu thay đổi lần cuối: 25/12/2026 · 383 chương trình · 63 đang mở_
+_Kiểm tra: 29/12/2026 · dữ liệu thay đổi lần cuối: 29/12/2026 · 384 chương trình · 65 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -35,6 +35,7 @@ _Kiểm tra: 28/12/2026 · dữ liệu thay đổi lần cuối: 25/12/2026 · 3
 | [Sacombank](https://techjobs.vn/companies/sacombank?utm_source=github&utm_medium=vn-student-programs) | [Sacombank HeadStart](https://sacombankcareer.com) | Thực tập | Tài chính, Công nghệ | 🟢 Đang mở | 2026 | — | 31/12/2026 |
 | Suntory PepsiCo Việt Nam | [Suntory PepsiCo Management Trainee Program](https://careers.suntorypepsico.vn/intro?id=171&meta_title=MT2026) | Quản trị viên tập sự | Kinh doanh – Marketing, Vận hành, Tài chính, Nhân sự | 🟢 Đang mở | 2026 | 23/11/2026 | 31/12/2026 |
 | [VNG](https://techjobs.vn/companies/vng?utm_source=github&utm_medium=vn-student-programs) | [VNG Game Product Owner Fresher \(GPOF\)](https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027) | Fresher | Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 14/12/2026 | 05/01/2027 |
+| Honda Việt Nam | [Chương trình Đồng nghiệp tương lai Honda Việt Nam \(Honda Vietnam Future Associate – HFA\)](https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1139) | Thực tập | Kỹ thuật, Vận hành, Kinh doanh – Marketing, Tài chính, Kiểm toán – Tư vấn, Tổng hợp | 🟢 Đang mở | 2026 | 28/12/2026 | 06/01/2027 |
 | The Chinese University of Hong Kong \(CUHK\) | [CUHK Admission Scholarships \(non-local undergraduates\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
 | The Chinese University of Hong Kong \(CUHK\) | [HKSAR Government Scholarship \(CUHK nomination, non-local\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/#hksar-government-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
 | National University of Singapore | [Internship and Research Immersion in Singapore \(IRIS\) @NUS](https://nusgs.nus.edu.sg/page/irisnus/) | Thực tập | Tổng hợp | 🟢 Đang mở | 2026 | — | 08/01/2027 |
@@ -45,6 +46,7 @@ _Kiểm tra: 28/12/2026 · dữ liệu thay đổi lần cuối: 25/12/2026 · 3
 | Đại học Công nghệ Nanyang \(NTU\), Singapore | [Nanyang Global Scholarship \(NTU Singapore\)](https://www.ntu.edu.sg/admissions/ug/scholarships/scholarship-opportunities/detail/nanyang-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 15/10/2026 | 20/01/2027 |
 | Đại học Công nghệ Nanyang \(NTU\), Singapore | [NTU ASEAN Undergraduate Scholarship](https://www.ntu.edu.sg/admissions/ug/scholarships/scholarship-opportunities/detail/asean-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 15/10/2026 | 20/01/2027 |
 | Ulsan National Institute of Science and Technology \(UNIST\) | [UNIST Scholarship \(International Undergraduate\)](https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do) | Học bổng | Công nghệ, Kỹ thuật, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 02/12/2026 | 22/01/2027 |
+| [Masan Group](https://techjobs.vn/companies/masan?utm_source=github&utm_medium=vn-student-programs) | [Masan Group Elite Programme](https://masancareers.com/) | Thực tập | Kinh doanh – Marketing, Tài chính, Kiểm toán – Tư vấn, Nhân sự | 🟢 Đang mở | 2026 | 25/12/2026 | 25/01/2027 |
 | University of Oxford | [Reach Oxford Scholarship](https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford) | Học bổng | Tổng hợp | 🟢 Đang mở | 2027 | — | 26/01/2027 |
 | Gwangju Institute of Science and Technology \(GIST\) | [GIST College Scholarship \(International Undergraduate\)](https://ipa.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf) | Học bổng | Công nghệ, Kỹ thuật | 🟢 Đang mở | 2026 | 01/12/2026 | 29/01/2027 |
 | UrBox | [UrBox Internship Program \(Future Talent Program\)](https://talent.urbox.vn/job/hn-urbox-internship-program-2026-2027-4208) | Thực tập | Công nghệ, Kinh doanh – Marketing, Vận hành | 🟢 Đang mở | 2026 | — | 31/01/2027 |
@@ -177,7 +179,7 @@ _Kiểm tra: 28/12/2026 · dữ liệu thay đổi lần cuối: 25/12/2026 · 3
 | Zhejiang University \(International Business School, Haining\) | [ZIBS Hai Scholarship](https://zibs.zju.edu.cn/enzibs/UndergraduateApplication/list.htm) | Học bổng | Kinh doanh – Marketing | ⚪ Chưa rõ | 2026 | — | — |
 
 <details>
-<summary>Đã đóng đợt gần nhất (227) — thường mở lại hằng năm</summary>
+<summary>Đã đóng đợt gần nhất (226) — thường mở lại hằng năm</summary>
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -304,7 +306,6 @@ _Kiểm tra: 28/12/2026 · dữ liệu thay đổi lần cuối: 25/12/2026 · 3
 | [VinMotion](https://techjobs.vn/companies/vinmotion?utm_source=github&utm_medium=vn-student-programs) | [VinMotion Talent Internship Program](https://vinmotion.net/career/engineering-internship) | Thực tập | Công nghệ | 🔴 Đã đóng | 2026 | — | 22/06/2026 |
 | [VietinBank](https://techjobs.vn/companies/vietinbank?utm_source=github&utm_medium=vn-student-programs) | [VietinBank Thực tập sinh CNTT & Dữ liệu](https://tuyendung.vietinbank.vn/tuyendung/thong-tin-tuyen-dung/TSC202606531T00597) | Thực tập | Công nghệ | 🔴 Đã đóng | 2026 | — | 21/06/2026 |
 | Zodinet Technology | [Zodinet Talent Internship Program \(Chương trình Thực tập sinh Tài năng Zodinet\)](https://zodinet.com/job/%f0%9f%9a%80-chuong-trinh-thuc-tap-sinh-tai-nang-zodinet-2026-%f0%9f%9a%80/) | Thực tập | Công nghệ | 🔴 Đã đóng | 2026 | 08/06/2026 | 19/06/2026 |
-| Honda Việt Nam | [Chương trình Đồng nghiệp tương lai Honda Việt Nam \(Honda Vietnam Future Associate – HFA\)](https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1086) | Thực tập | Kỹ thuật, Tổng hợp | 🔴 Đã đóng | 2026 | 03/06/2026 | 18/06/2026 |
 | HEINEKEN Việt Nam | [HEINEKEN Vietnam NextGen](https://careers.theheinekencompany.com/English/HEINEKEN-Vietnam) | Quản trị viên tập sự | Kinh doanh – Marketing | 🔴 Đã đóng | 2026 | 05/05/2026 | 16/06/2026 |
 | Bộ Giáo dục và Đào tạo \(Cục Hợp tác quốc tế\) | [Học bổng Chính phủ Ca-dắc-xtan diện Hiệp định \(đại học\)](https://icd.edu.vn/372/chi-tiet-tin-nho.html/BPF/vi-VN/CMS_Cat/Thong-Tin-Tuyen-Sinh/CMS_Detail/2418) | Học bổng | Tổng hợp | 🔴 Đã đóng | 2026 | — | 15/06/2026 |
 | [Rikkeisoft](https://techjobs.vn/companies/rikkeisoft?utm_source=github&utm_medium=vn-student-programs) | [Rikkei Future Leader \(RFL\)](https://tuyendung.rikkeisoft.com/recruitment/detail/2174-rikkei-future-leader-20261778822643) | Quản trị viên tập sự | Công nghệ | 🔴 Đã đóng | 2026 | — | 14/06/2026 |
