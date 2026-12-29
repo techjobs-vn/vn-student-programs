@@ -1631,12 +1631,13 @@
   {
     "program_slug": "honda-vietnam-future-associate",
     "year": 2026,
-    "opens_at": "2026-06-03",
-    "deadline": "2026-06-18",
+    "opens_at": "2026-12-28",
+    "deadline": "2027-01-06",
     "sources": [
-      "https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1086"
+      "https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1139",
+      "https://jobs.neu.edu.vn/jobs/honda-vietnam-future-associate-2027-mua-1-cong-ty-honda-viet-nam-1202612281501"
     ],
-    "updated_at": "2026-10-04"
+    "updated_at": "2026-12-29"
   },
   {
     "program_slug": "aht-graduate-program",
@@ -4204,5 +4205,16 @@
       "https://jobs.neu.edu.vn/jobs/game-product-owner-fresher-2027-vng-group-1202612161432"
     ],
     "updated_at": "2026-12-25"
+  },
+  {
+    "program_slug": "masan-group-elite-programme",
+    "year": 2026,
+    "opens_at": "2026-12-25",
+    "deadline": "2027-01-25",
+    "sources": [
+      "https://masancareers.com/",
+      "https://jobs.neu.edu.vn/jobs/masan-group-elite-programme-2027-masan-group-1202612281617"
+    ],
+    "updated_at": "2026-12-29"
   }
 ]

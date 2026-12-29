@@ -1943,3 +1943,19 @@
 {"url":"https://soict.hust.edu.vn/cac-nha-khoa-hoc-chuyen-gia-gan-bo-voi-soict-tham-gia-mang-luoi-chuyen-gia-ai-viet-nam-toan-cau.html","first_seen":"2026-12-28","verdict":"rejected","reason":"tin tức của trường, không phải chương trình tuyển dụng"}
 {"url":"https://soict.hust.edu.vn/hai-chuong-trinh-dao-tao-cua-soict-duoc-aqas-chung-nhan-kiem-dinh-chat-luong-co-dieu-kien.html","first_seen":"2026-12-28","verdict":"rejected","reason":"tin kiểm định chương trình đào tạo, không phải chương trình tuyển dụng"}
 {"url":"https://www.fit.hcmus.edu.vn/tin-tuc/d/khoa-cong-nghe-thong-tin-tuyen-dung-vi-tri-chuyen-vien","first_seen":"2026-12-28","verdict":"rejected","reason":"tin tuyển một vị trí lẻ (chuyên viên của khoa)"}
+{"url":"https://vieclam.tmu.edu.vn/nhan-vien-kinh-doanh-quoc-te-jxi6905771","first_seen":"2026-12-29","verdict":"rejected","reason":"tin tuyển một vị trí lẻ (nhân viên kinh doanh)"}
+{"url":"https://vieclam.tmu.edu.vn/cong-tac-vien-telemarketing-part-time-jxi6905369","first_seen":"2026-12-29","verdict":"rejected","reason":"cộng tác viên bán thời gian"}
+{"url":"https://vieclam.tmu.edu.vn/thoi-vu-tet-2027-circle-k-ha-noi-tuyen-dung-nhan-vien-ban-hang-full-time-part-time-jxi6904828","first_seen":"2026-12-29","verdict":"rejected","reason":"việc thời vụ Tết, không phải chương trình"}
+{"url":"https://vku.udn.vn/vi/notice/thong-bao-tuyen-dung-vien-chuc-dot-2-nam-2026/","first_seen":"2026-12-29","verdict":"rejected","reason":"tuyển viên chức của trường, không dành riêng cho sinh viên"}
+{"url":"https://vieclam.uet.vnu.edu.vn/thuc-tap-sinh-an-toan-thong-tin-va-an-ninh-mang-jxi6906634","first_seen":"2026-12-29","verdict":"rejected","reason":"tin tuyển một vị trí thực tập lẻ"}
+{"url":"https://vieclam.uet.vnu.edu.vn/thuc-tap-sinh-ha-tang-va-van-hanh-he-thong-jxi6906633","first_seen":"2026-12-29","verdict":"rejected","reason":"tin tuyển một vị trí thực tập lẻ"}
+{"url":"https://hcmc.ftu.edu.vn/category/nguoi-hoc/thuc-tap-viec-lam/page/5/","first_seen":"2026-12-29","verdict":"rejected","reason":"trang danh mục phân trang"}
+{"url":"https://jobs.neu.edu.vn/companies/fkth61ezkgj0vxn","first_seen":"2026-12-29","verdict":"rejected","reason":"trang hồ sơ công ty"}
+{"url":"https://jobs.neu.edu.vn/jobs/honda-vietnam-future-associate-2027-mua-1-cong-ty-honda-viet-nam-1202612281501","first_seen":"2026-12-29","verdict":"added","program_slug":"honda-vietnam-future-associate"}
+{"url":"https://www.honda.com.vn/tuyen-dung/co-hoi-viec-lam","first_seen":"2026-12-29","verdict":"rejected","reason":"trang tuyển dụng chung của công ty"}
+{"url":"https://jobs.neu.edu.vn/companies/2sqho4mvyqr62ie","first_seen":"2026-12-29","verdict":"rejected","reason":"trang hồ sơ công ty"}
+{"url":"https://jobs.neu.edu.vn/jobs/masan-group-elite-programme-2027-masan-group-1202612281617","first_seen":"2026-12-29","verdict":"added","program_slug":"masan-group-elite-programme"}
+{"url":"https://masancareers.com/","first_seen":"2026-12-29","verdict":"added","program_slug":"masan-group-elite-programme"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/tap-huan-can-bo-doan-nam-2026-nang-cao-ban-linh-so-phat-huy-tinh-than-doan-ket-va-suc-tre-neu","first_seen":"2026-12-29","verdict":"rejected","reason":"tin sự kiện Đoàn, không phải chương trình tuyển dụng"}
+{"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/hon-200-can-bo-doan-neu-khoi-dong-hanh-trinh-tap-huan-can-bo-doan-2026-dang-huong-va-tham-quan-khu-di-tich-k9-da-chong","first_seen":"2026-12-29","verdict":"rejected","reason":"tin sự kiện Đoàn, không phải chương trình tuyển dụng"}
+{"url":"https://forum.uit.edu.vn/u/Pham_DucLong","first_seen":"2026-12-29","verdict":"rejected","reason":"trang hồ sơ người dùng"}
