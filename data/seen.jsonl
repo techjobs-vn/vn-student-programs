@@ -1965,3 +1965,15 @@
 {"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/tuoi-tre-thu-do-khoi-day-tinh-than-doi-moi-sang-tao","first_seen":"2026-12-30","verdict":"rejected","reason":"tin Đoàn/sự kiện, không phải chương trình tuyển dụng"}
 {"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/hoi-nghi-ban-thuong-vu-tw-doan-lan-thu-ba-khoa-xiii-thao-luan-nhieu-chu-truong-giai-phap-lon-cho-nhiem-ky-2026-2031","first_seen":"2026-12-30","verdict":"rejected","reason":"tin công tác Đoàn, không phải chương trình tuyển dụng"}
 {"url":"https://youth.neu.edu.vn/vi/tin-tuc-2590/trung-uong-doan-cong-bo-10-su-kien-hoat-dong-tieu-bieu-nam-2026","first_seen":"2026-12-30","verdict":"rejected","reason":"tin tức Đoàn, không phải chương trình tuyển dụng"}
+{"url":"https://fetel.hcmus.edu.vn/kaist-and-samsung-electronics-global-epss-g-epss-fall-2027-graduate-admission/","first_seen":"2026-12-31","verdict":"added","program_slug":"kaist-samsung-global-epss"}
+{"url":"https://epss.kaist.ac.kr/global-epss/admission-guidelines","first_seen":"2026-12-31","verdict":"added","program_slug":"kaist-samsung-global-epss"}
+{"url":"https://fetel.hcmus.edu.vn/global-samsung-semiconductor-special-gsss-program-at-seoul-national-university-first-round-application-september-2027-admission/","first_seen":"2026-12-31","verdict":"added","program_slug":"snu-samsung-gsss"}
+{"url":"https://gsss.snu.ac.kr/application/submission-guide/first-round","first_seen":"2026-12-31","verdict":"added","program_slug":"snu-samsung-gsss"}
+{"url":"https://vieclam.ueh.edu.vn/cong-viec/talent-acquisition-intern_188001","first_seen":"2026-12-31","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.ueh.edu.vn/cong-viec/social-media-intern_187996","first_seen":"2026-12-31","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.ueh.edu.vn/cong-viec/hardware-internship-for-high-perform-computing-platform_187995","first_seen":"2026-12-31","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.ueh.edu.vn/cong-viec/embedded-software-engineer-intern_187994","first_seen":"2026-12-31","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.ueh.edu.vn/cong-viec/admin-intern_187993","first_seen":"2026-12-31","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://vieclam.ueh.edu.vn/cong-viec/embedded-android-intern_187992","first_seen":"2026-12-31","verdict":"rejected","reason":"tin thực tập một vị trí lẻ"}
+{"url":"https://httt.uit.edu.vn/thong-bao-sinh-vien-thuc-hien-khao-sat-y-kien-ve-hoat-dong-giang-day-cua-giang-vien-hoc-ky-1-nam-hoc-2026-2027/","first_seen":"2026-12-31","verdict":"rejected","reason":"thông báo khảo sát giảng dạy, không phải chương trình tuyển dụng"}
+{"url":"https://soict.hust.edu.vn/ngay-hoi-nghien-cuu-sinh-soict-2026-gap-go-ket-noi-va-cung-phat-trien.html","first_seen":"2026-12-31","verdict":"rejected","reason":"sự kiện nghiên cứu sinh, không phải chương trình tuyển dụng"}

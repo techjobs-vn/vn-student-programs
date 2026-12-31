@@ -12229,5 +12229,76 @@
     "added_at": "2026-12-29",
     "updated_at": "2026-12-29",
     "notes": "Theo form đăng ký: thực tập không phụ cấp."
+  },
+  {
+    "slug": "kaist-samsung-global-epss",
+    "name": "Global EPSS (KAIST – Samsung Electronics)",
+    "type": "scholarship",
+    "company": {
+      "name": "KAIST × Samsung Electronics",
+      "slug": null,
+      "domain": "kaist.ac.kr"
+    },
+    "official_url": "https://epss.kaist.ac.kr/global-epss/admission-guidelines",
+    "description": "Học bổng thạc sĩ, tiến sĩ ngành Kỹ thuật điện tại KAIST cho sinh viên xuất sắc Việt Nam, Malaysia, Thái Lan: toàn bộ học phí, sinh hoạt phí và việc làm tại Samsung Electronics sau tốt nghiệp.",
+    "fields": [
+      "engineering",
+      "tech"
+    ],
+    "eligibility": "Sinh viên xuất sắc từ các trường hàng đầu Việt Nam, Malaysia, Thái Lan; có hoặc sắp có bằng cử nhân (thạc sĩ) hay thạc sĩ (tiến sĩ) trước cuối tháng 8/2027, đạt chuẩn tiếng Anh.",
+    "recurring": "unknown",
+    "tracks": [],
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "notes": "Nộp qua cổng tuyển sinh sau đại học KAIST, chỉ cho kỳ mùa thu. Sau tốt nghiệp phải làm tại Samsung Electronics gấp đôi thời gian nhận học bổng.",
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "study_in": "abroad",
+    "highlights": [
+      "full_funding",
+      "living_stipend",
+      "return_commitment",
+      "needs_english_cert"
+    ]
+  },
+  {
+    "slug": "snu-samsung-gsss",
+    "name": "Global Samsung Semiconductor Special (GSSS) Program",
+    "type": "scholarship",
+    "company": {
+      "name": "Seoul National University × Samsung",
+      "slug": null,
+      "domain": "snu.ac.kr"
+    },
+    "official_url": "https://gsss.snu.ac.kr/application/submission-guide/first-round",
+    "description": "Học bổng toàn phần thạc sĩ, tiến sĩ về bán dẫn tại Đại học Quốc gia Seoul do Samsung tài trợ cho sinh viên Đông Nam Á, gồm học phí và sinh hoạt phí; tốt nghiệp làm việc tại Samsung Electronics.",
+    "fields": [
+      "engineering",
+      "tech"
+    ],
+    "eligibility": "Sinh viên Đông Nam Á có bằng cử nhân (hệ thạc sĩ) hoặc thạc sĩ (hệ tiến sĩ), cấp trước 31/8/2027; đạt yêu cầu ngôn ngữ (học bằng tiếng Anh, TOPIK 3 hoặc chứng chỉ tiếng Anh).",
+    "recurring": "yearly",
+    "tracks": [],
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "notes": "Nộp đơn vòng 1 qua email theo hướng dẫn trên trang. Trang còn có đợt tuyển bổ sung. Bắt buộc làm tại bộ phận Device Solutions của Samsung Electronics ở Hàn Quốc sau tốt nghiệp.",
+    "levels": [
+      "master",
+      "phd"
+    ],
+    "study_in": "abroad",
+    "highlights": [
+      "full_funding",
+      "living_stipend",
+      "return_commitment"
+    ]
   }
 ]
