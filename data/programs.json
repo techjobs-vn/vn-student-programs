@@ -12300,5 +12300,30 @@
       "living_stipend",
       "return_commitment"
     ]
+  },
+  {
+    "slug": "kaist-soc-summer-research-internship",
+    "name": "KAIST School of Computing Summer Research Internship",
+    "type": "internship",
+    "company": {
+      "name": "KAIST School of Computing",
+      "slug": null,
+      "domain": "kaist.ac.kr"
+    },
+    "official_url": "https://soc-global-internship.kaist.ac.kr/",
+    "description": "Thực tập nghiên cứu hè 8 tuần tại lab của KAIST School of Computing (Daejeon, Hàn Quốc) cho sinh viên đại học của các trường đối tác, gồm HUST, HCMUT và HCMUS.",
+    "fields": [
+      "tech"
+    ],
+    "duration": "8 tuần (28/06–20/08/2027)",
+    "eligibility": "Sinh viên đại học của HUST, HCMUT hoặc HCMUS (Việt Nam), còn đang học từ ngày nộp đơn đến 20/08/2027; hồ sơ bằng tiếng Anh.",
+    "recurring": "unknown",
+    "tracks": [],
+    "active": true,
+    "is_visible": true,
+    "source": "routine",
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "notes": "Thực tập tại Hàn Quốc, chỉ cho sinh viên 9 trường đối tác. Kinh phí dự kiến (chờ phê duyệt cuối): vé máy bay khứ hồi và 1.600.000 KRW sinh hoạt phí."
   }
 ]

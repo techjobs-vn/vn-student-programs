@@ -4249,5 +4249,16 @@
       "https://fetel.hcmus.edu.vn/global-samsung-semiconductor-special-gsss-program-at-seoul-national-university-first-round-application-september-2027-admission/"
     ],
     "updated_at": "2026-12-31"
+  },
+  {
+    "program_slug": "kaist-soc-summer-research-internship",
+    "year": 2026,
+    "opens_at": null,
+    "deadline": "2027-01-10",
+    "sources": [
+      "https://soc-global-internship.kaist.ac.kr/",
+      "https://soict.hust.edu.vn/co-hoi-thuc-tap-tai-kaist-school-of-computing-2027.html"
+    ],
+    "updated_at": "2026-12-31"
   }
 ]
