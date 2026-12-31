@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 31/12/2026 · dữ liệu thay đổi lần cuối: 29/12/2026 · 385 chương trình · 66 đang mở_
+_Kiểm tra: 31/12/2026 · dữ liệu thay đổi lần cuối: 31/12/2026 · 387 chương trình · 67 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -34,6 +34,7 @@ _Kiểm tra: 31/12/2026 · dữ liệu thay đổi lần cuối: 29/12/2026 · 3
 | HDBank | [HDBank Future Banker 2026](https://hdbank.com.vn/) | Thực tập | Tài chính, Kinh doanh – Marketing | 🟢 Đang mở | 2026 | — | 31/12/2026 |
 | [Sacombank](https://techjobs.vn/companies/sacombank?utm_source=github&utm_medium=vn-student-programs) | [Sacombank HeadStart](https://sacombankcareer.com) | Thực tập | Tài chính, Công nghệ | 🟢 Đang mở | 2026 | — | 31/12/2026 |
 | Suntory PepsiCo Việt Nam | [Suntory PepsiCo Management Trainee Program](https://careers.suntorypepsico.vn/intro?id=171&meta_title=MT2026) | Quản trị viên tập sự | Kinh doanh – Marketing, Vận hành, Tài chính, Nhân sự | 🟢 Đang mở | 2026 | 23/11/2026 | 31/12/2026 |
+| Seoul National University × Samsung | [Global Samsung Semiconductor Special \(GSSS\) Program](https://gsss.snu.ac.kr/application/submission-guide/first-round) | Học bổng | Kỹ thuật, Công nghệ | 🟢 Đang mở | 2026 | — | 03/01/2027 |
 | [VNG](https://techjobs.vn/companies/vng?utm_source=github&utm_medium=vn-student-programs) | [VNG Game Product Owner Fresher \(GPOF\)](https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027) | Fresher | Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 14/12/2026 | 05/01/2027 |
 | Honda Việt Nam | [Chương trình Đồng nghiệp tương lai Honda Việt Nam \(Honda Vietnam Future Associate – HFA\)](https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1139) | Thực tập | Kỹ thuật, Vận hành, Kinh doanh – Marketing, Tài chính, Kiểm toán – Tư vấn, Tổng hợp | 🟢 Đang mở | 2026 | 28/12/2026 | 06/01/2027 |
 | The Chinese University of Hong Kong \(CUHK\) | [CUHK Admission Scholarships \(non-local undergraduates\)](https://admission.cuhk.edu.hk/fees-financing-your-studies/scholarships/admission-scholarships-for-undergraduates-only/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 02/10/2026 | 07/01/2027 |
@@ -86,6 +87,7 @@ _Kiểm tra: 31/12/2026 · dữ liệu thay đổi lần cuối: 29/12/2026 · 3
 | [TinyFish](https://techjobs.vn/companies/tinyfish?utm_source=github&utm_medium=vn-student-programs) | [TinyFish Student Program](https://www.tinyfish.ai/students) | Đại sứ sinh viên | Công nghệ | 🟢 Đang mở | 2026 | — | — |
 | [WorldQuant](https://techjobs.vn/companies/worldquant?utm_source=github&utm_medium=vn-student-programs) | [WorldQuant BRAIN Research Consultant Program](https://worldquantbrain.com/consultant) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | — | — |
 | Aalto University | [Aalto University Excellence Scholarship \(Bachelor's\)](https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2027 | 07/01/2027 | 22/01/2027 |
+| KAIST × Samsung Electronics | [Global EPSS \(KAIST – Samsung Electronics\)](https://epss.kaist.ac.kr/global-epss/admission-guidelines) | Học bổng | Kỹ thuật, Công nghệ | 🟡 Sắp mở | 2027 | 07/01/2027 | 05/02/2027 |
 | Swedish Institute \(Viện Thụy Điển\) | [Swedish Institute Scholarship for Global Professionals](https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/) | Học bổng | Tổng hợp | 🟡 Sắp mở | 2027 | 08/02/2027 | 24/02/2027 |
 | Daegu Gyeongbuk Institute of Science and Technology \(DGIST\) | [DGIST Scholarship \(International Undergraduate\)](https://www.dgist.ac.kr/iuadm/sub04_01.do) | Học bổng | Công nghệ, Kỹ thuật | 🟡 Sắp mở | 2026 | — | — |
 | [Qualcomm AI Research Vietnam](https://techjobs.vn/companies/qualcomm?utm_source=github&utm_medium=vn-student-programs) | [Qualcomm AI Residency Program \(Việt Nam\)](https://www.qualcomm.com/research/artificial-intelligence/ai-residency-program) | Graduate | Công nghệ | 🟡 Sắp mở | 2026 | — | — |

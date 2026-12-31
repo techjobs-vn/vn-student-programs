@@ -4227,5 +4227,27 @@
       "https://forum.uit.edu.vn/t/integrix-technologies-internship-program-2027/165510"
     ],
     "updated_at": "2026-12-29"
+  },
+  {
+    "program_slug": "kaist-samsung-global-epss",
+    "year": 2027,
+    "opens_at": "2027-01-07",
+    "deadline": "2027-02-05",
+    "sources": [
+      "https://epss.kaist.ac.kr/global-epss/admission-guidelines",
+      "https://fetel.hcmus.edu.vn/kaist-and-samsung-electronics-global-epss-g-epss-fall-2027-graduate-admission/"
+    ],
+    "updated_at": "2026-12-31"
+  },
+  {
+    "program_slug": "snu-samsung-gsss",
+    "year": 2026,
+    "opens_at": null,
+    "deadline": "2027-01-03",
+    "sources": [
+      "https://gsss.snu.ac.kr/application/submission-guide/first-round",
+      "https://fetel.hcmus.edu.vn/global-samsung-semiconductor-special-gsss-program-at-seoul-national-university-first-round-application-september-2027-admission/"
+    ],
+    "updated_at": "2026-12-31"
   }
 ]
