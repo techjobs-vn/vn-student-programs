@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 01/01/2027 · dữ liệu thay đổi lần cuối: 31/12/2026 · 387 chương trình · 63 đang mở_
+_Kiểm tra: 02/01/2027 · dữ liệu thay đổi lần cuối: 31/12/2026 · 387 chương trình · 63 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
