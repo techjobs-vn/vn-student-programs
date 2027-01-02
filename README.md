@@ -15,7 +15,7 @@ Phần lớn các chương trình này **không nằm trên trang tuyển dụng
 ## Danh sách
 
 <!-- PROGRAMS:START — tự sinh bởi scripts/render-readme.mjs, đừng sửa tay -->
-_Kiểm tra: 02/01/2027 · dữ liệu thay đổi lần cuối: 31/12/2026 · 387 chương trình · 63 đang mở_
+_Kiểm tra: 02/01/2027 · dữ liệu thay đổi lần cuối: 02/01/2027 · 387 chương trình · 63 đang mở_
 
 | Công ty | Chương trình | Loại | Lĩnh vực | Trạng thái | Đợt | Mở đơn | Hạn nộp |
 | --- | --- | --- | --- | --- | :---: | :---: | :---: |
@@ -25,11 +25,12 @@ _Kiểm tra: 02/01/2027 · dữ liệu thay đổi lần cuối: 31/12/2026 · 3
 | [MoMo](https://techjobs.vn/companies/momo?utm_source=github&utm_medium=vn-student-programs) | [MoMo Talent \(Product Trainee\)](https://momo.careers/momo-talent) | Graduate | Công nghệ | 🟢 Đang mở | 2026 | 29/07/2026 | — |
 | [NAB Innovation Centre Vietnam](https://techjobs.vn/companies/nab-vietnam?utm_source=github&utm_medium=vn-student-programs) | [NAB WeCamp Training Program](https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/NAB-WeCamp-Training-Program---Batch-13--Open-for-female-talents-_JR120469) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | 30/07/2026 | — |
 | [Binance](https://techjobs.vn/companies/binance?utm_source=github&utm_medium=vn-student-programs) | [Binance Accelerator Program](https://jobs.lever.co/binance/ae1a07c1-c971-403c-906b-79d8c16e4f2d) | Graduate | Công nghệ | 🟢 Đang mở | 2026 | 02/08/2026 | — |
-| [MB Bank](https://techjobs.vn/companies/mbbank?utm_source=github&utm_medium=vn-student-programs) | [MB Trainee – Khối Công nghệ thông tin](https://careers.mbbank.com.vn/vi) | Fresher | Công nghệ | 🟢 Đang mở | 2026 | 02/08/2026 | — |
 | [Katalon](https://techjobs.vn/companies/katalon?utm_source=github&utm_medium=vn-student-programs) | [Katalon Internship Program](https://katalon.com/careers/internship) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | 18/08/2026 | — |
 | Gates Cambridge Trust \(Đại học Cambridge\) | [Gates Cambridge Scholarship](https://www.gatescambridge.org/apply/eligibility/) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 11/09/2026 | — |
 | [TPBank](https://techjobs.vn/companies/tpbank?utm_source=github&utm_medium=vn-student-programs) | [TPBank Tập sự tiềm năng \(Công nghệ\)](https://tuyendung.tpb.vn/vi/jobs/RkV54P) | Fresher | Công nghệ | 🟢 Đang mở | 2026 | 15/09/2026 | — |
 | Swire Coca-Cola Việt Nam | [Chương trình Thực tập Coca-Cola STEMX](https://careersvn.app.swirecocacola.com/job/Ch%C6%B0%C6%A1ng-Tr%C3%ACnh-Th%E1%BB%B1c-T%E1%BA%ADp-Coca-Cola-STEMX-2026-Nh%C3%A0-M%C3%A1y-Mi%E1%BB%81n-B%E1%BA%AFc-%28H%C3%A0-N%E1%BB%99i%29/1283-vi_VN/) | Thực tập | Kỹ thuật, Vận hành | 🟢 Đang mở | 2026 | 17/09/2026 | — |
+| [MB Bank](https://techjobs.vn/companies/mbbank?utm_source=github&utm_medium=vn-student-programs) | [MB Trainee – Khối Công nghệ thông tin](https://careers.mbbank.com.vn/viec-lam) | Fresher | Công nghệ | 🟢 Đang mở | 2026 | 02/08/2026 | 02/01/2027 |
+| UrBox | [UrBox Internship Program \(Future Talent Program\)](https://talent.urbox.vn/careers) | Thực tập | Công nghệ, Kinh doanh – Marketing, Vận hành | 🟢 Đang mở | 2026 | — | 02/01/2027 |
 | Seoul National University × Samsung | [Global Samsung Semiconductor Special \(GSSS\) Program](https://gsss.snu.ac.kr/application/submission-guide/first-round) | Học bổng | Kỹ thuật, Công nghệ | 🟢 Đang mở | 2026 | — | 03/01/2027 |
 | [VNG](https://techjobs.vn/companies/vng?utm_source=github&utm_medium=vn-student-programs) | [VNG Game Product Owner Fresher \(GPOF\)](https://career.vng.com.vn/danh-cho-sinh-vien/gpof-2027) | Fresher | Kinh doanh – Marketing | 🟢 Đang mở | 2026 | 14/12/2026 | 05/01/2027 |
 | Honda Việt Nam | [Chương trình Đồng nghiệp tương lai Honda Việt Nam \(Honda Vietnam Future Associate – HFA\)](https://www.honda.com.vn/tuyen-dung/chi-tiet-co-hoi-nghe-nghiep?id=1139) | Thực tập | Kỹ thuật, Vận hành, Kinh doanh – Marketing, Tài chính, Kiểm toán – Tư vấn, Tổng hợp | 🟢 Đang mở | 2026 | 28/12/2026 | 06/01/2027 |
@@ -47,7 +48,6 @@ _Kiểm tra: 02/01/2027 · dữ liệu thay đổi lần cuối: 31/12/2026 · 3
 | University of Oxford | [Reach Oxford Scholarship](https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford) | Học bổng | Tổng hợp | 🟢 Đang mở | 2027 | — | 26/01/2027 |
 | Gwangju Institute of Science and Technology \(GIST\) | [GIST College Scholarship \(International Undergraduate\)](https://ipa.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf) | Học bổng | Công nghệ, Kỹ thuật | 🟢 Đang mở | 2026 | 01/12/2026 | 29/01/2027 |
 | Integrix Technologies | [Integrix Technologies Internship Program](https://integrixtech.com/integrix-internship-program-2027) | Thực tập | Công nghệ | 🟢 Đang mở | 2026 | — | 31/01/2027 |
-| UrBox | [UrBox Internship Program \(Future Talent Program\)](https://talent.urbox.vn/job/hn-urbox-internship-program-2026-2027-4208) | Thực tập | Công nghệ, Kinh doanh – Marketing, Vận hành | 🟢 Đang mở | 2026 | — | 31/01/2027 |
 | Maastricht University | [UM NL Global Studies Scholarship](https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/um-nl-global-studies) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 01/10/2026 | 01/02/2027 |
 | [F88](https://techjobs.vn/companies/f88?utm_source=github&utm_medium=vn-student-programs) | [F88 IT Freshers](https://nhansu.f88.vn/itfreshers2027) | Fresher | Công nghệ | 🟢 Đang mở | 2027 | — | 15/02/2027 |
 | National University of Singapore \(NUS\) | [ASEAN Undergraduate Scholarship](https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-singapore-permanent-residents/asean-undergraduate-scholarship) | Học bổng | Tổng hợp | 🟢 Đang mở | 2026 | 16/12/2026 | 17/02/2027 |
