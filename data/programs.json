@@ -1414,7 +1414,7 @@
       "name": "MB Bank",
       "slug": "mbbank"
     },
-    "official_url": "https://careers.mbbank.com.vn/vi",
+    "official_url": "https://careers.mbbank.com.vn/viec-lam",
     "description": "Chương trình tuyển fresher và thực tập sinh cho các trung tâm thuộc khối CNTT, dành cho sinh viên năm cuối hoặc mới tốt nghiệp, với vị trí AI Engineer và Information Security GRC.",
     "tracks": [
       "AI Engineer",
@@ -1429,7 +1429,7 @@
     "is_visible": true,
     "source": "routine",
     "added_at": "2026-10-01",
-    "updated_at": "2026-10-04"
+    "updated_at": "2027-01-02"
   },
   {
     "slug": "tpbank-tap-su-tiem-nang",
@@ -11940,7 +11940,7 @@
       "slug": null,
       "domain": "urbox.vn"
     },
-    "official_url": "https://talent.urbox.vn/job/hn-urbox-internship-program-2026-2027-4208",
+    "official_url": "https://talent.urbox.vn/careers",
     "description": "Chương trình thực tập 6 tháng tại UrBox với ba nhánh Business, Operations, Technology & Product, dành cho sinh viên tốt nghiệp 2027 hoặc mới tốt nghiệp.",
     "tracks": [
       "Business",
@@ -11959,8 +11959,8 @@
     "is_visible": true,
     "source": "routine",
     "added_at": "2026-10-29",
-    "updated_at": "2026-10-29",
-    "notes": "Trang ghi bắt đầu toàn thời gian 04/01/2027 nhưng hạn 31/01/2027: cần xác nhận."
+    "updated_at": "2027-01-02",
+    "notes": "Link tin tuyển (talent.urbox.vn) trả 410 và trang tuyển dụng UrBox không còn đăng chương trình. Ngày đóng là lúc techjobs.vn thấy tin bị gỡ, không phải hạn chính thức (hạn công bố trước đó: 31/01/2027)."
   },
   {
     "slug": "huawei-vietnam-campus-recruitment",
